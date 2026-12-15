@@ -2,7 +2,3 @@ node_modules/
 data/
 .env
 *.log
-
-# Données réelles du personnel : ne jamais publier
-reprise-paie-genius.json
-scripts/reprise-page-en-ligne-essai.json

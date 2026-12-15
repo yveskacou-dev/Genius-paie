@@ -1,0 +1,2615 @@
+{
+ "format": "genius-paie-artifact",
+ "version": 1,
+ "source": "navigateur (poste de Genius, 15/10/2026)",
+ "exportedAt": "2026-10-16T11:41:03.453Z",
+ "company": {
+  "fields": {
+   "emp_nom": "GENIUS GROUPS SAS",
+   "emp_adresse": "Abidjan, Côte d'Ivoire",
+   "emp_tel": "0704750465",
+   "emp_mail": "hello@genius.ci",
+   "emp_rccm": "CI-ABJ-03-2025-B17-00081",
+   "emp_ncc": "2504566S",
+   "emp_cnps": ""
+  },
+  "extras": [],
+  "params": {
+   "p_plaf_ret": 3375000,
+   "p_plaf_pf": 70000,
+   "p_plaf_at": 75000,
+   "p_ret_s": 6.3,
+   "p_ret_p": 7.7,
+   "p_pf": 5,
+   "p_mat": 0.75,
+   "p_at": 2,
+   "p_cmu_s": 500,
+   "p_cmu_p": 500
+  },
+  "logo": null
+ },
+ "persons": [
+  {
+   "id": "pmv9gqas47p3s",
+   "type": "salarie",
+   "fields": {
+    "statut": "Actif",
+    "sal_nom": "YAPO GRACE NOHA ",
+    "sal_matricule": "MAT-GEN-GY001",
+    "sal_cnps": "",
+    "sal_poste": "CEO ASSOCIATIVE TECHNOLOGY",
+    "sal_dept": "Direction Générale",
+    "sal_adresse": "Abidjan Adjamé Payet ",
+    "sal_tel": "0758075326",
+    "sal_mail": "yapograce262@gmail.com",
+    "per_mode": "Espèces",
+    "per_banque": "",
+    "sal_categorie": "",
+    "sal_contrat": "CDD",
+    "sal_fin_contrat": "2027-10-01",
+    "sal_embauche": "2026-10-01",
+    "sal_situation": "Célibataire",
+    "sal_enfants": "0",
+    "cmu_pers": "1",
+    "cg_ant": "4.4",
+    "stg_type": "Stage école",
+    "stg_debut": "",
+    "stg_fin": "",
+    "stg_ecole": "",
+    "stg_tuteur": "",
+    "base": "100000"
+   },
+   "lists": {
+    "comp": [
+     {
+      "l": "Sursalaire",
+      "m": 0
+     }
+    ],
+    "ind": [
+     {
+      "l": "Indemnité de transport",
+      "m": 0
+     }
+    ]
+   },
+   "majLe": "2026-10-15T13:58:30.870Z"
+  },
+  {
+   "id": "pmv9ixznoqw89",
+   "type": "salarie",
+   "fields": {
+    "statut": "Actif",
+    "sal_nom": "AMAND WADJA AKRE JOSEPH ",
+    "sal_matricule": "MAT-GEN-WA002",
+    "sal_cnps": "",
+    "sal_poste": "WALLET OPERATIONS",
+    "sal_dept": "Direction Générale",
+    "sal_adresse": "Abidjan Cocody Abatta ",
+    "sal_tel": "+225 07 17 58 53 83",
+    "sal_mail": "joseph@genius.ci",
+    "per_mode": "Espèces",
+    "per_banque": "",
+    "sal_categorie": "",
+    "sal_contrat": "Alternance",
+    "sal_fin_contrat": "2028-01-05",
+    "sal_embauche": "2026-01-05",
+    "sal_situation": "Célibataire",
+    "sal_enfants": "0",
+    "cmu_pers": "1",
+    "cg_ant": "0",
+    "stg_type": "Stage de qualification",
+    "stg_debut": "2026-01-05",
+    "stg_fin": "",
+    "stg_ecole": "",
+    "stg_tuteur": "",
+    "base": "50000"
+   },
+   "lists": {
+    "comp": [
+     {
+      "l": "Sursalaire",
+      "m": 0
+     }
+    ],
+    "ind": [
+     {
+      "l": "Indemnité de transport",
+      "m": 0
+     }
+    ]
+   },
+   "majLe": "2026-10-15T14:05:39.677Z"
+  },
+  {
+   "id": "pmv9ixznw1dl6",
+   "type": "stagiaire",
+   "fields": {
+    "statut": "Actif",
+    "sal_nom": "AMAND WADJA MOBIO EMMANUEL ",
+    "sal_matricule": "MAT-GEN-WA001",
+    "sal_cnps": "",
+    "sal_poste": "PRODUCT ANALYST et BUSINESS ANALYST",
+    "sal_dept": "Communication et Vente",
+    "sal_adresse": "Abidjan Port-Bouet",
+    "sal_tel": "+225 05 75 37 80 59",
+    "sal_mail": "emmanuel@genius.ci",
+    "per_mode": "Espèces",
+    "per_banque": "",
+    "sal_categorie": "",
+    "sal_contrat": "CDI",
+    "sal_fin_contrat": "",
+    "sal_embauche": "2026-03-02",
+    "sal_situation": "Célibataire",
+    "sal_enfants": "0",
+    "cmu_pers": "1",
+    "cg_ant": "0",
+    "stg_type": "Stage de qualification",
+    "stg_debut": "",
+    "stg_fin": "",
+    "stg_ecole": "",
+    "stg_tuteur": "",
+    "base": "0"
+   },
+   "lists": {
+    "stg": [
+     {
+      "l": "Indemnité de stage",
+      "m": 100000
+     }
+    ]
+   },
+   "majLe": "2026-10-15T13:01:03.100Z"
+  },
+  {
+   "id": "pmv9ixznw4lrb",
+   "type": "salarie",
+   "fields": {
+    "statut": "Actif",
+    "sal_nom": "N'ZOUE KOUAKOU KAN MONDESIR FIDEL ",
+    "sal_matricule": "MAT-GEN-NF001",
+    "sal_cnps": "",
+    "sal_poste": "CPO (Chief Product Officer)",
+    "sal_dept": "Communication et Vente",
+    "sal_adresse": "Abidjan Cocody Bonoumin ",
+    "sal_tel": "+225 0787658125",
+    "sal_mail": "fidel@genius.ci",
+    "per_mode": "Virement bancaire",
+    "per_banque": "",
+    "sal_categorie": "",
+    "sal_contrat": "CDI",
+    "sal_fin_contrat": "",
+    "sal_embauche": "2025-09-01",
+    "sal_situation": "Célibataire",
+    "sal_enfants": "0",
+    "cmu_pers": "1",
+    "cg_ant": "0",
+    "stg_type": "Stage école",
+    "stg_debut": "",
+    "stg_fin": "",
+    "stg_ecole": "",
+    "stg_tuteur": "",
+    "base": "150000"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T13:03:10.862Z"
+  },
+  {
+   "id": "pmv9ixznx2j38",
+   "type": "stagiaire",
+   "fields": {
+    "statut": "Actif",
+    "sal_nom": "IRIE PRINCE PHAIZAN WASSA",
+    "sal_matricule": "MAT-GEN-PI001",
+    "sal_cnps": "",
+    "sal_poste": "PRODUCT MANAGER JUNIOR DESIGNER",
+    "sal_dept": "Communication et Vente",
+    "sal_adresse": "Abidjan Abobo Dokui",
+    "sal_tel": "+225 07 01 54 93 43",
+    "sal_mail": "wassa@genius.ci",
+    "per_mode": "Virement bancaire",
+    "per_banque": "",
+    "sal_categorie": "",
+    "sal_contrat": "CDI",
+    "sal_fin_contrat": "",
+    "sal_embauche": "2026-09-15",
+    "sal_situation": "Célibataire",
+    "sal_enfants": "0",
+    "cmu_pers": "1",
+    "cg_ant": "0",
+    "stg_type": "Stage de qualification",
+    "stg_debut": "2026-09-15",
+    "stg_fin": "2026-12-15",
+    "stg_ecole": "",
+    "stg_tuteur": "",
+    "base": "0"
+   },
+   "lists": {
+    "stg": [
+     {
+      "l": "Indemnité de stage",
+      "m": 80000
+     }
+    ]
+   },
+   "majLe": "2026-10-15T13:05:47.651Z"
+  },
+  {
+   "id": "pmv9ixznyyw25",
+   "type": "stagiaire",
+   "fields": {
+    "statut": "Actif",
+    "sal_nom": "KACOU YVES ARNAUD",
+    "sal_matricule": "MAT-GEN-YK001",
+    "sal_cnps": "",
+    "sal_poste": "Dev IT",
+    "sal_dept": "Informatique et Systèmes d'Information",
+    "sal_adresse": "Abidjan Yopougon Akadjoba",
+    "sal_tel": "+225 01 51 20 58 53",
+    "sal_mail": "yves@genius.ci",
+    "per_mode": "Espèces",
+    "per_banque": "",
+    "sal_categorie": "",
+    "sal_contrat": "CDI",
+    "sal_fin_contrat": "",
+    "sal_embauche": "2026-09-14",
+    "sal_situation": "Célibataire",
+    "sal_enfants": "0",
+    "cmu_pers": "1",
+    "cg_ant": "0",
+    "stg_type": "Stage école",
+    "stg_debut": "2026-09-14",
+    "stg_fin": "2027-03-14",
+    "stg_ecole": "",
+    "stg_tuteur": "",
+    "base": "0"
+   },
+   "lists": {
+    "stg": [
+     {
+      "l": "Indemnité de stage",
+      "m": 75000
+     }
+    ]
+   },
+   "majLe": "2026-10-15T15:53:53.597Z"
+  },
+  {
+   "id": "pmv9ixznzw3qt",
+   "type": "stagiaire",
+   "fields": {
+    "statut": "Actif",
+    "sal_nom": "KOFFI BAH HANS DORGELES",
+    "sal_matricule": "MAT-GEN-BK001",
+    "sal_cnps": "",
+    "sal_poste": "ACCOUNT ANALYSTE",
+    "sal_dept": "Direction Générale",
+    "sal_adresse": "Abidjan Yopougon Ananeraie",
+    "sal_tel": "+225 07 67 56 65 73",
+    "sal_mail": "hans@genius.ci",
+    "per_mode": "Virement bancaire",
+    "per_banque": "",
+    "sal_categorie": "",
+    "sal_contrat": "CDI",
+    "sal_fin_contrat": "",
+    "sal_embauche": "2026-09-07",
+    "sal_situation": "Célibataire",
+    "sal_enfants": "0",
+    "cmu_pers": "1",
+    "cg_ant": "0",
+    "stg_type": "Stage école",
+    "stg_debut": "2026-09-07",
+    "stg_fin": "2027-03-07",
+    "stg_ecole": "",
+    "stg_tuteur": "",
+    "base": "0"
+   },
+   "lists": {
+    "stg": [
+     {
+      "l": "Indemnité de stage",
+      "m": 70000
+     }
+    ]
+   },
+   "majLe": "2026-10-15T18:01:54.804Z"
+  },
+  {
+   "id": "pmv9ixzo00b5r",
+   "type": "stagiaire",
+   "fields": {
+    "statut": "Actif",
+    "sal_nom": "KOUAME MOAYE CHRIST MANUEL",
+    "sal_matricule": "MAT-GEN-MK001",
+    "sal_cnps": "",
+    "sal_poste": "Dev IT",
+    "sal_dept": "Informatique et Systèmes d'Information",
+    "sal_adresse": "Abidjan Yopougon ",
+    "sal_tel": "+225 07 89 59 97 00",
+    "sal_mail": "christ@genius.ci",
+    "per_mode": "Espèces",
+    "per_banque": "",
+    "sal_categorie": "",
+    "sal_contrat": "CDI",
+    "sal_fin_contrat": "",
+    "sal_embauche": "2026-04-20",
+    "sal_situation": "Célibataire",
+    "sal_enfants": "0",
+    "cmu_pers": "1",
+    "cg_ant": "0",
+    "stg_type": "Stage école",
+    "stg_debut": "2026-04-20",
+    "stg_fin": "2026-10-20",
+    "stg_ecole": "",
+    "stg_tuteur": "",
+    "base": "0"
+   },
+   "lists": {
+    "stg": [
+     {
+      "l": "Indemnité de stage",
+      "m": 100000
+     }
+    ]
+   },
+   "majLe": "2026-10-15T15:54:59.799Z"
+  },
+  {
+   "id": "pmv9ixzo1e8at",
+   "type": "salarie",
+   "fields": {
+    "statut": "Actif",
+    "sal_nom": "LACINA MIEZAN  TIMOTHEE ",
+    "sal_matricule": "MAT-GEN-LT001",
+    "sal_cnps": "",
+    "sal_poste": "Digital Manager",
+    "sal_dept": "Communication et Vente",
+    "sal_adresse": "Abidjan Cocody Abatta",
+    "sal_tel": "+225 01 01 28 84 56",
+    "sal_mail": "timothee@genius.ci",
+    "per_mode": "Espèces",
+    "per_banque": "",
+    "sal_categorie": "",
+    "sal_contrat": "CDI",
+    "sal_fin_contrat": "",
+    "sal_embauche": "2025-09-01",
+    "sal_situation": "Célibataire",
+    "sal_enfants": "0",
+    "cmu_pers": "1",
+    "cg_ant": "2.2",
+    "stg_type": "Stage école",
+    "stg_debut": "",
+    "stg_fin": "",
+    "stg_ecole": "",
+    "stg_tuteur": "",
+    "base": "100000"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T13:19:24.938Z"
+  },
+  {
+   "id": "pmv9ixzo2hre7",
+   "type": "stagiaire",
+   "fields": {
+    "statut": "Actif",
+    "sal_nom": "LACINA EZAN KOUAO PAUL",
+    "sal_matricule": "MAT-GEN-EL001",
+    "sal_cnps": "",
+    "sal_poste": "ANALYSTE COMPTABLE",
+    "sal_dept": "Direction Générale",
+    "sal_adresse": "Abidjan Cocody Abatta",
+    "sal_tel": "+225 07 89 37 64 59",
+    "sal_mail": "paul@genius.ci",
+    "per_mode": "Espèces",
+    "per_banque": "",
+    "sal_categorie": "",
+    "sal_contrat": "CDI",
+    "sal_fin_contrat": "",
+    "sal_embauche": "2026-01-05",
+    "sal_situation": "Célibataire",
+    "sal_enfants": "0",
+    "cmu_pers": "1",
+    "cg_ant": "0",
+    "stg_type": "Stage de qualification",
+    "stg_debut": "2026-01-05",
+    "stg_fin": "2028-01-05",
+    "stg_ecole": "",
+    "stg_tuteur": "",
+    "base": "0"
+   },
+   "lists": {
+    "stg": [
+     {
+      "l": "Indemnité de stage",
+      "m": 100000
+     }
+    ]
+   },
+   "majLe": "2026-10-15T13:25:39.689Z"
+  },
+  {
+   "id": "pmv9ixzo3akfg",
+   "type": "salarie",
+   "fields": {
+    "statut": "Actif",
+    "sal_nom": "LACINA KABLANTCHI SALOMON ",
+    "sal_matricule": "MAT-GEN-KL001",
+    "sal_cnps": "",
+    "sal_poste": "WALLET OPERATIONS",
+    "sal_dept": "Direction Générale",
+    "sal_adresse": "Abidjan Cocody Abatta ",
+    "sal_tel": "+225 07 10 16 00 62",
+    "sal_mail": "salomonlacina@gmail.com",
+    "per_mode": "Espèces",
+    "per_banque": "",
+    "sal_categorie": "",
+    "sal_contrat": "Alternance",
+    "sal_fin_contrat": "2028-01-01",
+    "sal_embauche": "2026-01-05",
+    "sal_situation": "Célibataire",
+    "sal_enfants": "0",
+    "cmu_pers": "1",
+    "cg_ant": "0",
+    "stg_type": "Stage de qualification",
+    "stg_debut": "",
+    "stg_fin": "",
+    "stg_ecole": "",
+    "stg_tuteur": "",
+    "base": "60000"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T13:22:44.722Z"
+  },
+  {
+   "id": "pmv9ixzo3o5oq",
+   "type": "stagiaire",
+   "fields": {
+    "statut": "Actif",
+    "sal_nom": "LOUA RUTH LISANDRE",
+    "sal_matricule": "MAT-GEN-RL001",
+    "sal_cnps": "",
+    "sal_poste": "CONTENT CREATOR & MARKETING",
+    "sal_dept": "Communication et Vente",
+    "sal_adresse": "Abidjan Songon ",
+    "sal_tel": "+225 07 14 41 68 02",
+    "sal_mail": "lisandre@genius.ci",
+    "per_mode": "Espèces",
+    "per_banque": "",
+    "sal_categorie": "",
+    "sal_contrat": "CDI",
+    "sal_fin_contrat": "",
+    "sal_embauche": "2026-09-15",
+    "sal_situation": "Célibataire",
+    "sal_enfants": "0",
+    "cmu_pers": "1",
+    "cg_ant": "0",
+    "stg_type": "Stage école",
+    "stg_debut": "2026-09-15",
+    "stg_fin": "2027-03-15",
+    "stg_ecole": "",
+    "stg_tuteur": "",
+    "base": "0"
+   },
+   "lists": {
+    "stg": [
+     {
+      "l": "Indemnité de stage",
+      "m": 80000
+     }
+    ]
+   },
+   "majLe": "2026-10-15T18:02:36.680Z"
+  },
+  {
+   "id": "pmv9ixzo4uqwz",
+   "type": "stagiaire",
+   "fields": {
+    "statut": "Actif",
+    "sal_nom": "M'BRA ASSASY MARIE-ESTHER",
+    "sal_matricule": "MAT-GEN-AM001",
+    "sal_cnps": "",
+    "sal_poste": "SUPPORT CLIENT N1 ET GESTION DES RECLAMATIONS",
+    "sal_dept": "Communication et Vente",
+    "sal_adresse": "Abidjan Cocody ",
+    "sal_tel": "+225 07 87 41 34 41",
+    "sal_mail": "assasy@genius.ci",
+    "per_mode": "Espèces",
+    "per_banque": "",
+    "sal_categorie": "",
+    "sal_contrat": "CDI",
+    "sal_fin_contrat": "",
+    "sal_embauche": "2026-09-15",
+    "sal_situation": "Célibataire",
+    "sal_enfants": "0",
+    "cmu_pers": "1",
+    "cg_ant": "0",
+    "stg_type": "Stage de qualification",
+    "stg_debut": "2026-09-15",
+    "stg_fin": "2026-12-15",
+    "stg_ecole": "",
+    "stg_tuteur": "",
+    "base": "0"
+   },
+   "lists": {
+    "stg": [
+     {
+      "l": "Indemnité de stage",
+      "m": 80000
+     }
+    ]
+   },
+   "majLe": "2026-10-15T15:55:31.867Z"
+  },
+  {
+   "id": "pmv9ixzo570f0",
+   "type": "salarie",
+   "fields": {
+    "statut": "Actif",
+    "sal_nom": "MBENE BAMBA ",
+    "sal_matricule": "MAT-GEN-BM001",
+    "sal_cnps": "",
+    "sal_poste": "CCO (Chief Customer Officer)",
+    "sal_dept": "Communication et Vente",
+    "sal_adresse": "Abidjan Abobo ",
+    "sal_tel": "+225 0749516990",
+    "sal_mail": "mbene@genius.ci",
+    "per_mode": "Espèces",
+    "per_banque": "",
+    "sal_categorie": "",
+    "sal_contrat": "CDI",
+    "sal_fin_contrat": "",
+    "sal_embauche": "2025-09-01",
+    "sal_situation": "Célibataire",
+    "sal_enfants": "0",
+    "cmu_pers": "1",
+    "cg_ant": "0",
+    "stg_type": "Stage école",
+    "stg_debut": "",
+    "stg_fin": "",
+    "stg_ecole": "",
+    "stg_tuteur": "",
+    "base": "150000"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T13:33:14.669Z"
+  },
+  {
+   "id": "pmv9ixzo60knd",
+   "type": "salarie",
+   "fields": {
+    "statut": "Actif",
+    "sal_nom": "N'da",
+    "sal_matricule": "MAT-GEN-NJ001",
+    "sal_cnps": "",
+    "sal_poste": "CEO et CTO",
+    "sal_dept": "Direction Générale",
+    "sal_adresse": "",
+    "sal_tel": "+225 07 05 34 85 29",
+    "sal_mail": "jeremie@genius.ci",
+    "per_mode": "Virement bancaire",
+    "per_banque": "",
+    "sal_categorie": "",
+    "sal_contrat": "CDI",
+    "sal_fin_contrat": "",
+    "sal_embauche": "2025-07-28",
+    "sal_situation": "Célibataire",
+    "sal_enfants": "0",
+    "cmu_pers": "1",
+    "cg_ant": "0",
+    "stg_type": "Stage école",
+    "stg_debut": "",
+    "stg_fin": "",
+    "stg_ecole": "",
+    "stg_tuteur": "",
+    "base": "0"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T12:37:57.078Z"
+  },
+  {
+   "id": "pmv9ixzo72x3x",
+   "type": "stagiaire",
+   "fields": {
+    "statut": "Actif",
+    "sal_nom": "N'GORAN AHOU ANGE DESIREE",
+    "sal_matricule": "MAT-GEN-AN001",
+    "sal_cnps": "",
+    "sal_poste": "Dev IT",
+    "sal_dept": "Informatique et Systèmes d'Information",
+    "sal_adresse": "Abidjan Abobo ",
+    "sal_tel": "+225 07 48 30 01 11",
+    "sal_mail": "desiree@genius.ci",
+    "per_mode": "Espèces",
+    "per_banque": "",
+    "sal_categorie": "",
+    "sal_contrat": "CDI",
+    "sal_fin_contrat": "",
+    "sal_embauche": "2026-09-14",
+    "sal_situation": "Célibataire",
+    "sal_enfants": "0",
+    "cmu_pers": "1",
+    "cg_ant": "0",
+    "stg_type": "Stage de qualification",
+    "stg_debut": "2026-09-14",
+    "stg_fin": "2026-12-14",
+    "stg_ecole": "",
+    "stg_tuteur": "",
+    "base": "0"
+   },
+   "lists": {
+    "stg": [
+     {
+      "l": "Indemnité de stage",
+      "m": 80000
+     }
+    ]
+   },
+   "majLe": "2026-10-15T15:57:49.851Z"
+  },
+  {
+   "id": "pmv9ixzo8j3dn",
+   "type": "salarie",
+   "fields": {
+    "statut": "Actif",
+    "sal_nom": "MODJO ROXANE ",
+    "sal_matricule": "MAT-GEN-MR001",
+    "sal_cnps": "",
+    "sal_poste": "Chargée des Opérations",
+    "sal_dept": "Direction Générale",
+    "sal_adresse": "Abidjan Cocody Abatta ",
+    "sal_tel": "+225 0707918554",
+    "sal_mail": "roxane@genius.ci",
+    "per_mode": "Espèces",
+    "per_banque": "",
+    "sal_categorie": "",
+    "sal_contrat": "CDI",
+    "sal_fin_contrat": "",
+    "sal_embauche": "2025-09-01",
+    "sal_situation": "Célibataire",
+    "sal_enfants": "0",
+    "cmu_pers": "1",
+    "cg_ant": "0",
+    "stg_type": "Stage école",
+    "stg_debut": "",
+    "stg_fin": "",
+    "stg_ecole": "",
+    "stg_tuteur": "",
+    "base": "150000"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T13:37:05.804Z"
+  },
+  {
+   "id": "pmv9ixzo9wwge",
+   "type": "stagiaire",
+   "fields": {
+    "statut": "Actif",
+    "sal_nom": "SALA MANOU ",
+    "sal_matricule": "MAT-GEN-MS001",
+    "sal_cnps": "",
+    "sal_poste": "MERCHANT ONBORDING & COMPLIANCE",
+    "sal_dept": "Communication et Vente",
+    "sal_adresse": "Abidjan Cocody Faya  ",
+    "sal_tel": "+225 07 09 95 82 83",
+    "sal_mail": "sala@genius.ci",
+    "per_mode": "Espèces",
+    "per_banque": "",
+    "sal_categorie": "",
+    "sal_contrat": "CDI",
+    "sal_fin_contrat": "",
+    "sal_embauche": "2026-03-23",
+    "sal_situation": "Célibataire",
+    "sal_enfants": "0",
+    "cmu_pers": "1",
+    "cg_ant": "0",
+    "stg_type": "Stage école",
+    "stg_debut": "2026-03-23",
+    "stg_fin": "",
+    "stg_ecole": "",
+    "stg_tuteur": "",
+    "base": "0"
+   },
+   "lists": {
+    "stg": [
+     {
+      "l": "Indemnité de stage",
+      "m": 100000
+     }
+    ]
+   },
+   "majLe": "2026-10-15T13:39:57.741Z"
+  },
+  {
+   "id": "pmv9ixzoaq5le",
+   "type": "salarie",
+   "fields": {
+    "statut": "Actif",
+    "sal_nom": "SIALOU MICHAEL ",
+    "sal_matricule": "MAT-GEN-SM001",
+    "sal_cnps": "",
+    "sal_poste": "DEV IT MOBILE LEAD",
+    "sal_dept": "Informatique et Systèmes d'Information",
+    "sal_adresse": "Abidjan Bingerville ",
+    "sal_tel": "+225 07 09 59 79 04",
+    "sal_mail": "michael@genius.ci",
+    "per_mode": "Virement bancaire",
+    "per_banque": "",
+    "sal_categorie": "",
+    "sal_contrat": "CDD",
+    "sal_fin_contrat": "2028-06-01",
+    "sal_embauche": "2026-06-01",
+    "sal_situation": "Célibataire",
+    "sal_enfants": "0",
+    "cmu_pers": "1",
+    "cg_ant": "2.2",
+    "stg_type": "Stage école",
+    "stg_debut": "",
+    "stg_fin": "",
+    "stg_ecole": "",
+    "stg_tuteur": "",
+    "base": "110000"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T15:56:54.830Z"
+  },
+  {
+   "id": "pmv9ixzobyz2y",
+   "type": "stagiaire",
+   "fields": {
+    "statut": "Actif",
+    "sal_nom": "SOSSIE ESMON SEMANDE ",
+    "sal_matricule": "MAT-GEN-ES001",
+    "sal_cnps": "",
+    "sal_poste": "Dev IT",
+    "sal_dept": "Informatique et Systèmes d'Information",
+    "sal_adresse": "Abidjan Bingerville ",
+    "sal_tel": "0595083334",
+    "sal_mail": "esmon.sossie@epitech.eu",
+    "per_mode": "Espèces",
+    "per_banque": "",
+    "sal_categorie": "",
+    "sal_contrat": "CDI",
+    "sal_fin_contrat": "",
+    "sal_embauche": "2026-09-09",
+    "sal_situation": "Célibataire",
+    "sal_enfants": "0",
+    "cmu_pers": "1",
+    "cg_ant": "0",
+    "stg_type": "Stage de qualification",
+    "stg_debut": "2026-09-09",
+    "stg_fin": "",
+    "stg_ecole": "",
+    "stg_tuteur": "",
+    "base": "50000"
+   },
+   "lists": {
+    "stg": [
+     {
+      "l": "Indemnité de stage",
+      "m": 80000
+     }
+    ]
+   },
+   "majLe": "2026-10-15T16:34:31.411Z"
+  },
+  {
+   "id": "pmv9ixzoeonmf",
+   "type": "stagiaire",
+   "fields": {
+    "statut": "Actif",
+    "sal_nom": "TANO ANIMAN MARCLAINE OCEANE NYORAI ",
+    "sal_matricule": "MAT-GEN-AT001",
+    "sal_cnps": "",
+    "sal_poste": "SUPPORT CLIENT",
+    "sal_dept": "Communication et Vente",
+    "sal_adresse": "Abidjan Bingerville ",
+    "sal_tel": "+225 07 67 48 40 01",
+    "sal_mail": "tanonelly7@gmail.com",
+    "per_mode": "Espèces",
+    "per_banque": "",
+    "sal_categorie": "",
+    "sal_contrat": "CDI",
+    "sal_fin_contrat": "",
+    "sal_embauche": "2026-09-21",
+    "sal_situation": "Célibataire",
+    "sal_enfants": "0",
+    "cmu_pers": "1",
+    "cg_ant": "0",
+    "stg_type": "Stage de qualification",
+    "stg_debut": "2026-09-21",
+    "stg_fin": "2026-12-21",
+    "stg_ecole": "",
+    "stg_tuteur": "",
+    "base": "0"
+   },
+   "lists": {
+    "stg": [
+     {
+      "l": "Indemnité de stage",
+      "m": 80000
+     }
+    ]
+   },
+   "majLe": "2026-10-15T15:55:53.651Z"
+  },
+  {
+   "id": "pmv9ixzohjiia",
+   "type": "salarie",
+   "fields": {
+    "statut": "Actif",
+    "sal_nom": "YAO EMMANUEL ",
+    "sal_matricule": "MAT-GEN-YE001",
+    "sal_cnps": "",
+    "sal_poste": "CTO (Chief Technology Officer)",
+    "sal_dept": "Informatique et Systèmes d'Information",
+    "sal_adresse": "Abidjan Cocody Bonoumin ",
+    "sal_tel": "+225 05 56 98 50 04",
+    "sal_mail": "yao@genius.ci",
+    "per_mode": "Espèces",
+    "per_banque": "",
+    "sal_categorie": "",
+    "sal_contrat": "CDI",
+    "sal_fin_contrat": "",
+    "sal_embauche": "2025-09-02",
+    "sal_situation": "Célibataire",
+    "sal_enfants": "0",
+    "cmu_pers": "1",
+    "cg_ant": "0",
+    "stg_type": "Stage école",
+    "stg_debut": "",
+    "stg_fin": "",
+    "stg_ecole": "",
+    "stg_tuteur": "",
+    "base": "150000"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T13:52:54.853Z"
+  },
+  {
+   "id": "pmv9ixzojizjb",
+   "type": "stagiaire",
+   "fields": {
+    "statut": "Actif",
+    "sal_nom": "YAO MOYE ELIOTT KENAN ",
+    "sal_matricule": "MAT-GEN-MY001",
+    "sal_cnps": "",
+    "sal_poste": "Dev IT",
+    "sal_dept": "Informatique et Systèmes d'Information",
+    "sal_adresse": "Abidjan Yopougon ",
+    "sal_tel": "+225 01 71 92 52 04",
+    "sal_mail": "eliott@genius.com",
+    "per_mode": "Virement bancaire",
+    "per_banque": "",
+    "sal_categorie": "",
+    "sal_contrat": "CDI",
+    "sal_fin_contrat": "",
+    "sal_embauche": "2026-03-30",
+    "sal_situation": "Célibataire",
+    "sal_enfants": "0",
+    "cmu_pers": "1",
+    "cg_ant": "0",
+    "stg_type": "Stage de qualification",
+    "stg_debut": "2026-03-30",
+    "stg_fin": "",
+    "stg_ecole": "",
+    "stg_tuteur": "",
+    "base": "0"
+   },
+   "lists": {
+    "stg": [
+     {
+      "l": "Indemnité de stage",
+      "m": 100000
+     }
+    ]
+   },
+   "majLe": "2026-10-15T13:56:09.791Z"
+  },
+  {
+   "id": "pmv9ixzon5a3b",
+   "type": "stagiaire",
+   "fields": {
+    "statut": "Actif",
+    "sal_nom": "ZOKOU LOUSSOUKO RUBEN",
+    "sal_matricule": "MAT-GEN-LZ001",
+    "sal_cnps": "",
+    "sal_poste": "GRAPHIC DESIGNER",
+    "sal_dept": "Communication et Vente",
+    "sal_adresse": "Abidjan Cocody Faya ",
+    "sal_tel": "+225 05 08 16 94 03",
+    "sal_mail": "ruben@genius.ci",
+    "per_mode": "Espèces",
+    "per_banque": "",
+    "sal_categorie": "",
+    "sal_contrat": "CDI",
+    "sal_fin_contrat": "",
+    "sal_embauche": "2026-09-14",
+    "sal_situation": "Célibataire",
+    "sal_enfants": "0",
+    "cmu_pers": "1",
+    "cg_ant": "0",
+    "stg_type": "Stage école",
+    "stg_debut": "2026-09-14",
+    "stg_fin": "2027-03-14",
+    "stg_ecole": "",
+    "stg_tuteur": "",
+    "base": "0"
+   },
+   "lists": {
+    "stg": [
+     {
+      "l": "Indemnité de stage",
+      "m": 80000
+     }
+    ]
+   },
+   "majLe": "2026-10-15T15:52:25.212Z"
+  },
+  {
+   "id": "pmv9ixzoqrwdw",
+   "type": "stagiaire",
+   "fields": {
+    "statut": "Actif",
+    "sal_nom": "ZON DJIHITRMOU CINDY STEPHANIE ",
+    "sal_matricule": "MAT-GEN-DZ001",
+    "sal_cnps": "",
+    "sal_poste": "CHARGEE DES AFFAIRES JURIDIQUES CONFORMITE ET ACCOMPAGNEMENT DES ENTREPRISES",
+    "sal_dept": "Direction Générale",
+    "sal_adresse": "Abidjan Yopougon ",
+    "sal_tel": "+225 07 13 79 86 03",
+    "sal_mail": "cindy@genius.ci",
+    "per_mode": "Virement bancaire",
+    "per_banque": "",
+    "sal_categorie": "",
+    "sal_contrat": "CDI",
+    "sal_fin_contrat": "",
+    "sal_embauche": "2026-09-16",
+    "sal_situation": "Célibataire",
+    "sal_enfants": "0",
+    "cmu_pers": "1",
+    "cg_ant": "0",
+    "stg_type": "Stage de qualification",
+    "stg_debut": "2026-09-16",
+    "stg_fin": "2027-03-16",
+    "stg_ecole": "",
+    "stg_tuteur": "",
+    "base": "0"
+   },
+   "lists": {
+    "stg": [
+     {
+      "l": "Indemnité de stage",
+      "m": 80000
+     }
+    ]
+   },
+   "majLe": "2026-10-15T15:53:21.158Z"
+  }
+ ],
+ "bulletins": [
+  {
+   "id": "GG-BP-202610-00003",
+   "seq": 3,
+   "type": "salarie",
+   "periode": "2026-10",
+   "personId": "pmv9ixzo1e8at",
+   "nom": "LACINA MIEZAN  TIMOTHEE ",
+   "matricule": "MAT-GEN-LT001",
+   "brut": 100000,
+   "net": 89200,
+   "emisLe": "2026-10-15T14:10:19.748Z",
+   "snapshot": {
+    "type": "salarie",
+    "p": {
+     "statut": "Actif",
+     "sal_nom": "LACINA MIEZAN  TIMOTHEE ",
+     "sal_matricule": "MAT-GEN-LT001",
+     "sal_cnps": "",
+     "sal_poste": "Digital Manager",
+     "sal_dept": "Communication et Vente",
+     "sal_adresse": "Abidjan Cocody Abatta",
+     "sal_tel": "+225 01 01 28 84 56",
+     "sal_mail": "timothee@genius.ci",
+     "per_mode": "Espèces",
+     "per_banque": "",
+     "sal_categorie": "",
+     "sal_contrat": "CDI",
+     "sal_fin_contrat": "",
+     "sal_embauche": "2025-09-01",
+     "sal_situation": "Célibataire",
+     "sal_enfants": "0",
+     "cmu_pers": "1",
+     "cg_ant": "0",
+     "stg_type": "Stage école",
+     "stg_debut": "",
+     "stg_fin": "",
+     "stg_ecole": "",
+     "stg_tuteur": "",
+     "base": "100000"
+    },
+    "lists": {
+     "comp": [],
+     "ind": [],
+     "imp": []
+    },
+    "m": {
+     "per_mois": "2026-10",
+     "per_paiement": "2026-10-15",
+     "per_mode": "Espèces",
+     "per_banque": "",
+     "its": "4000",
+     "avance": "0",
+     "acompte": "0",
+     "autre_lib": "Autre retenue",
+     "autre_mt": "0",
+     "jours": "20",
+     "cg_ant": "0",
+     "cg_pris": "0"
+    },
+    "co": {
+     "fields": {
+      "emp_nom": "GENIUS GROUPS SAS",
+      "emp_adresse": "Abidjan, Côte d'Ivoire",
+      "emp_tel": "0704750465",
+      "emp_mail": "hello@genius.ci",
+      "emp_rccm": "CI-ABJ-03-2025-B17-00081",
+      "emp_ncc": "2504566S",
+      "emp_cnps": ""
+     },
+     "extras": [],
+     "params": {
+      "p_plaf_ret": 3375000,
+      "p_plaf_pf": 70000,
+      "p_plaf_at": 75000,
+      "p_ret_s": 6.3,
+      "p_ret_p": 7.7,
+      "p_pf": 5,
+      "p_mat": 0.75,
+      "p_at": 2,
+      "p_cmu_s": 500,
+      "p_cmu_p": 500
+     }
+    }
+   }
+  },
+  {
+   "id": "GG-BP-202610-00004",
+   "seq": 4,
+   "type": "salarie",
+   "periode": "2026-10",
+   "personId": "pmv9ixzoaq5le",
+   "nom": "SIALOU MICHAEL ",
+   "matricule": "MAT-GEN-SM001",
+   "brut": 110000,
+   "net": 96970,
+   "emisLe": "2026-10-15T16:12:46.975Z",
+   "snapshot": {
+    "type": "salarie",
+    "p": {
+     "statut": "Actif",
+     "sal_nom": "SIALOU MICHAEL ",
+     "sal_matricule": "MAT-GEN-SM001",
+     "sal_cnps": "",
+     "sal_poste": "DEV IT MOBILE LEAD",
+     "sal_dept": "Informatique et Systèmes d'Information",
+     "sal_adresse": "Abidjan Bingerville ",
+     "sal_tel": "+225 07 09 59 79 04",
+     "sal_mail": "michael@genius.ci",
+     "per_mode": "Virement bancaire",
+     "per_banque": "",
+     "sal_categorie": "",
+     "sal_contrat": "CDD",
+     "sal_fin_contrat": "2028-06-01",
+     "sal_embauche": "2026-06-01",
+     "sal_situation": "Célibataire",
+     "sal_enfants": "0",
+     "cmu_pers": "1",
+     "cg_ant": "0",
+     "stg_type": "Stage école",
+     "stg_debut": "",
+     "stg_fin": "",
+     "stg_ecole": "",
+     "stg_tuteur": "",
+     "base": "110000"
+    },
+    "lists": {
+     "comp": [],
+     "ind": [],
+     "imp": []
+    },
+    "m": {
+     "per_mois": "2026-10",
+     "per_paiement": "2026-10-15",
+     "per_mode": "Espèces",
+     "per_banque": "",
+     "its": "5600",
+     "avance": "0",
+     "acompte": "0",
+     "autre_lib": "Autre retenue",
+     "autre_mt": "0",
+     "jours": "20",
+     "cg_ant": "0",
+     "cg_pris": "0"
+    },
+    "co": {
+     "fields": {
+      "emp_nom": "GENIUS GROUPS SAS",
+      "emp_adresse": "Abidjan, Côte d'Ivoire",
+      "emp_tel": "0704750465",
+      "emp_mail": "hello@genius.ci",
+      "emp_rccm": "CI-ABJ-03-2025-B17-00081",
+      "emp_ncc": "2504566S",
+      "emp_cnps": ""
+     },
+     "extras": [],
+     "params": {
+      "p_plaf_ret": 3375000,
+      "p_plaf_pf": 70000,
+      "p_plaf_at": 75000,
+      "p_ret_s": 6.3,
+      "p_ret_p": 7.7,
+      "p_pf": 5,
+      "p_mat": 0.75,
+      "p_at": 2,
+      "p_cmu_s": 500,
+      "p_cmu_p": 500
+     }
+    }
+   }
+  },
+  {
+   "id": "GG-BS-202610-00005",
+   "seq": 5,
+   "type": "stagiaire",
+   "periode": "2026-10",
+   "personId": "pmv9ixznx2j38",
+   "nom": "IRIE PRINCE PHAIZAN WASSA",
+   "matricule": "MAT-GEN-PI001",
+   "brut": 80000,
+   "net": 80000,
+   "emisLe": "2026-10-15T16:15:29.486Z",
+   "snapshot": {
+    "type": "stagiaire",
+    "p": {
+     "statut": "Actif",
+     "sal_nom": "IRIE PRINCE PHAIZAN WASSA",
+     "sal_matricule": "MAT-GEN-PI001",
+     "sal_cnps": "",
+     "sal_poste": "PRODUCT MANAGER JUNIOR DESIGNER",
+     "sal_dept": "Communication et Vente",
+     "sal_adresse": "Abidjan Abobo Dokui",
+     "sal_tel": "+225 07 01 54 93 43",
+     "sal_mail": "wassa@genius.ci",
+     "per_mode": "Virement bancaire",
+     "per_banque": "",
+     "sal_categorie": "",
+     "sal_contrat": "CDI",
+     "sal_fin_contrat": "",
+     "sal_embauche": "2026-09-15",
+     "sal_situation": "Célibataire",
+     "sal_enfants": "0",
+     "cmu_pers": "1",
+     "cg_ant": "0",
+     "stg_type": "Stage de qualification",
+     "stg_debut": "2026-09-15",
+     "stg_fin": "2026-12-15",
+     "stg_ecole": "",
+     "stg_tuteur": "",
+     "base": "0"
+    },
+    "lists": {
+     "stg": [
+      {
+       "l": "Indemnité de stage",
+       "m": 80000
+      }
+     ],
+     "imp": []
+    },
+    "m": {
+     "per_mois": "2026-10",
+     "per_paiement": "2026-10-15",
+     "per_mode": "Espèces",
+     "per_banque": "",
+     "its": "0",
+     "avance": "0",
+     "acompte": "0",
+     "autre_lib": "Autre retenue",
+     "autre_mt": "0",
+     "jours": "30",
+     "cg_ant": "0",
+     "cg_pris": "0"
+    },
+    "co": {
+     "fields": {
+      "emp_nom": "GENIUS GROUPS SAS",
+      "emp_adresse": "Abidjan, Côte d'Ivoire",
+      "emp_tel": "0704750465",
+      "emp_mail": "hello@genius.ci",
+      "emp_rccm": "CI-ABJ-03-2025-B17-00081",
+      "emp_ncc": "2504566S",
+      "emp_cnps": ""
+     },
+     "extras": [],
+     "params": {
+      "p_plaf_ret": 3375000,
+      "p_plaf_pf": 70000,
+      "p_plaf_at": 75000,
+      "p_ret_s": 6.3,
+      "p_ret_p": 7.7,
+      "p_pf": 5,
+      "p_mat": 0.75,
+      "p_at": 2,
+      "p_cmu_s": 500,
+      "p_cmu_p": 500
+     }
+    }
+   }
+  },
+  {
+   "id": "GG-BS-202610-00006",
+   "seq": 6,
+   "type": "stagiaire",
+   "periode": "2026-10",
+   "personId": "pmv9ixznyyw25",
+   "nom": "KACOU YVES ARNAUD",
+   "matricule": "MAT-GEN-YK001",
+   "brut": 75000,
+   "net": 75000,
+   "emisLe": "2026-10-15T16:16:23.303Z",
+   "snapshot": {
+    "type": "stagiaire",
+    "p": {
+     "statut": "Actif",
+     "sal_nom": "KACOU YVES ARNAUD",
+     "sal_matricule": "MAT-GEN-YK001",
+     "sal_cnps": "",
+     "sal_poste": "Dev IT",
+     "sal_dept": "Informatique et Systèmes d'Information",
+     "sal_adresse": "Abidjan Yopougon Akadjoba",
+     "sal_tel": "+225 01 51 20 58 53",
+     "sal_mail": "yves@genius.ci",
+     "per_mode": "Espèces",
+     "per_banque": "",
+     "sal_categorie": "",
+     "sal_contrat": "CDI",
+     "sal_fin_contrat": "",
+     "sal_embauche": "2026-09-14",
+     "sal_situation": "Célibataire",
+     "sal_enfants": "0",
+     "cmu_pers": "1",
+     "cg_ant": "0",
+     "stg_type": "Stage école",
+     "stg_debut": "2026-09-14",
+     "stg_fin": "2027-03-14",
+     "stg_ecole": "",
+     "stg_tuteur": "",
+     "base": "0"
+    },
+    "lists": {
+     "stg": [
+      {
+       "l": "Indemnité de stage",
+       "m": 75000
+      }
+     ],
+     "imp": []
+    },
+    "m": {
+     "per_mois": "2026-10",
+     "per_paiement": "2026-10-15",
+     "per_mode": "Espèces",
+     "per_banque": "",
+     "its": "0",
+     "avance": "0",
+     "acompte": "0",
+     "autre_lib": "Autre retenue",
+     "autre_mt": "0",
+     "jours": "30",
+     "cg_ant": "0",
+     "cg_pris": "0"
+    },
+    "co": {
+     "fields": {
+      "emp_nom": "GENIUS GROUPS SAS",
+      "emp_adresse": "Abidjan, Côte d'Ivoire",
+      "emp_tel": "0704750465",
+      "emp_mail": "hello@genius.ci",
+      "emp_rccm": "CI-ABJ-03-2025-B17-00081",
+      "emp_ncc": "2504566S",
+      "emp_cnps": ""
+     },
+     "extras": [],
+     "params": {
+      "p_plaf_ret": 3375000,
+      "p_plaf_pf": 70000,
+      "p_plaf_at": 75000,
+      "p_ret_s": 6.3,
+      "p_ret_p": 7.7,
+      "p_pf": 5,
+      "p_mat": 0.75,
+      "p_at": 2,
+      "p_cmu_s": 500,
+      "p_cmu_p": 500
+     }
+    }
+   }
+  },
+  {
+   "id": "GG-BS-202610-00008",
+   "seq": 8,
+   "type": "stagiaire",
+   "periode": "2026-10",
+   "personId": "pmv9ixzo00b5r",
+   "nom": "KOUAME MOAYE CHRIST MANUEL",
+   "matricule": "MAT-GEN-MK001",
+   "brut": 100000,
+   "net": 100000,
+   "emisLe": "2026-10-15T16:17:47.587Z",
+   "snapshot": {
+    "type": "stagiaire",
+    "p": {
+     "statut": "Actif",
+     "sal_nom": "KOUAME MOAYE CHRIST MANUEL",
+     "sal_matricule": "MAT-GEN-MK001",
+     "sal_cnps": "",
+     "sal_poste": "Dev IT",
+     "sal_dept": "Informatique et Systèmes d'Information",
+     "sal_adresse": "Abidjan Yopougon ",
+     "sal_tel": "+225 07 89 59 97 00",
+     "sal_mail": "christ@genius.ci",
+     "per_mode": "Espèces",
+     "per_banque": "",
+     "sal_categorie": "",
+     "sal_contrat": "CDI",
+     "sal_fin_contrat": "",
+     "sal_embauche": "2026-04-20",
+     "sal_situation": "Célibataire",
+     "sal_enfants": "0",
+     "cmu_pers": "1",
+     "cg_ant": "0",
+     "stg_type": "Stage école",
+     "stg_debut": "2026-04-20",
+     "stg_fin": "2026-10-20",
+     "stg_ecole": "",
+     "stg_tuteur": "",
+     "base": "0"
+    },
+    "lists": {
+     "stg": [
+      {
+       "l": "Indemnité de stage",
+       "m": 100000
+      }
+     ],
+     "imp": []
+    },
+    "m": {
+     "per_mois": "2026-10",
+     "per_paiement": "2026-10-15",
+     "per_mode": "Espèces",
+     "per_banque": "",
+     "its": "0",
+     "avance": "0",
+     "acompte": "0",
+     "autre_lib": "Autre retenue",
+     "autre_mt": "0",
+     "jours": "30",
+     "cg_ant": "0",
+     "cg_pris": "0"
+    },
+    "co": {
+     "fields": {
+      "emp_nom": "GENIUS GROUPS SAS",
+      "emp_adresse": "Abidjan, Côte d'Ivoire",
+      "emp_tel": "0704750465",
+      "emp_mail": "hello@genius.ci",
+      "emp_rccm": "CI-ABJ-03-2025-B17-00081",
+      "emp_ncc": "2504566S",
+      "emp_cnps": ""
+     },
+     "extras": [],
+     "params": {
+      "p_plaf_ret": 3375000,
+      "p_plaf_pf": 70000,
+      "p_plaf_at": 75000,
+      "p_ret_s": 6.3,
+      "p_ret_p": 7.7,
+      "p_pf": 5,
+      "p_mat": 0.75,
+      "p_at": 2,
+      "p_cmu_s": 500,
+      "p_cmu_p": 500
+     }
+    }
+   }
+  },
+  {
+   "id": "GG-BS-202610-00009",
+   "seq": 9,
+   "type": "stagiaire",
+   "periode": "2026-10",
+   "personId": "pmv9ixzo2hre7",
+   "nom": "LACINA EZAN KOUAO PAUL",
+   "matricule": "MAT-GEN-EL001",
+   "brut": 100000,
+   "net": 100000,
+   "emisLe": "2026-10-15T16:18:45.302Z",
+   "snapshot": {
+    "type": "stagiaire",
+    "p": {
+     "statut": "Actif",
+     "sal_nom": "LACINA EZAN KOUAO PAUL",
+     "sal_matricule": "MAT-GEN-EL001",
+     "sal_cnps": "",
+     "sal_poste": "ANALYSTE COMPTABLE",
+     "sal_dept": "Direction Générale",
+     "sal_adresse": "Abidjan Cocody Abatta",
+     "sal_tel": "+225 07 89 37 64 59",
+     "sal_mail": "paul@genius.ci",
+     "per_mode": "Espèces",
+     "per_banque": "",
+     "sal_categorie": "",
+     "sal_contrat": "CDI",
+     "sal_fin_contrat": "",
+     "sal_embauche": "2026-01-05",
+     "sal_situation": "Célibataire",
+     "sal_enfants": "0",
+     "cmu_pers": "1",
+     "cg_ant": "0",
+     "stg_type": "Stage de qualification",
+     "stg_debut": "2026-01-05",
+     "stg_fin": "2028-01-05",
+     "stg_ecole": "",
+     "stg_tuteur": "",
+     "base": "0"
+    },
+    "lists": {
+     "stg": [
+      {
+       "l": "Indemnité de stage",
+       "m": 100000
+      }
+     ],
+     "imp": []
+    },
+    "m": {
+     "per_mois": "2026-10",
+     "per_paiement": "2026-10-15",
+     "per_mode": "Espèces",
+     "per_banque": "",
+     "its": "0",
+     "avance": "0",
+     "acompte": "0",
+     "autre_lib": "Autre retenue",
+     "autre_mt": "0",
+     "jours": "30",
+     "cg_ant": "0",
+     "cg_pris": "0"
+    },
+    "co": {
+     "fields": {
+      "emp_nom": "GENIUS GROUPS SAS",
+      "emp_adresse": "Abidjan, Côte d'Ivoire",
+      "emp_tel": "0704750465",
+      "emp_mail": "hello@genius.ci",
+      "emp_rccm": "CI-ABJ-03-2025-B17-00081",
+      "emp_ncc": "2504566S",
+      "emp_cnps": ""
+     },
+     "extras": [],
+     "params": {
+      "p_plaf_ret": 3375000,
+      "p_plaf_pf": 70000,
+      "p_plaf_at": 75000,
+      "p_ret_s": 6.3,
+      "p_ret_p": 7.7,
+      "p_pf": 5,
+      "p_mat": 0.75,
+      "p_at": 2,
+      "p_cmu_s": 500,
+      "p_cmu_p": 500
+     }
+    }
+   }
+  },
+  {
+   "id": "GG-BS-202610-00011",
+   "seq": 11,
+   "type": "stagiaire",
+   "periode": "2026-10",
+   "personId": "pmv9ixzo4uqwz",
+   "nom": "M'BRA ASSASY MARIE-ESTHER",
+   "matricule": "MAT-GEN-AM001",
+   "brut": 80000,
+   "net": 80000,
+   "emisLe": "2026-10-15T16:25:55.997Z",
+   "snapshot": {
+    "type": "stagiaire",
+    "p": {
+     "statut": "Actif",
+     "sal_nom": "M'BRA ASSASY MARIE-ESTHER",
+     "sal_matricule": "MAT-GEN-AM001",
+     "sal_cnps": "",
+     "sal_poste": "SUPPORT CLIENT N1 ET GESTION DES RECLAMATIONS",
+     "sal_dept": "Communication et Vente",
+     "sal_adresse": "Abidjan Cocody ",
+     "sal_tel": "+225 07 87 41 34 41",
+     "sal_mail": "assasy@genius.ci",
+     "per_mode": "Espèces",
+     "per_banque": "",
+     "sal_categorie": "",
+     "sal_contrat": "CDI",
+     "sal_fin_contrat": "",
+     "sal_embauche": "2026-09-15",
+     "sal_situation": "Célibataire",
+     "sal_enfants": "0",
+     "cmu_pers": "1",
+     "cg_ant": "0",
+     "stg_type": "Stage de qualification",
+     "stg_debut": "2026-09-15",
+     "stg_fin": "2026-12-15",
+     "stg_ecole": "",
+     "stg_tuteur": "",
+     "base": "0"
+    },
+    "lists": {
+     "stg": [
+      {
+       "l": "Indemnité de stage",
+       "m": 80000
+      }
+     ],
+     "imp": []
+    },
+    "m": {
+     "per_mois": "2026-10",
+     "per_paiement": "2026-10-15",
+     "per_mode": "Espèces",
+     "per_banque": "",
+     "its": "0",
+     "avance": "0",
+     "acompte": "0",
+     "autre_lib": "Autre retenue",
+     "autre_mt": "0",
+     "jours": "30",
+     "cg_ant": "0",
+     "cg_pris": "0"
+    },
+    "co": {
+     "fields": {
+      "emp_nom": "GENIUS GROUPS SAS",
+      "emp_adresse": "Abidjan, Côte d'Ivoire",
+      "emp_tel": "0704750465",
+      "emp_mail": "hello@genius.ci",
+      "emp_rccm": "CI-ABJ-03-2025-B17-00081",
+      "emp_ncc": "2504566S",
+      "emp_cnps": ""
+     },
+     "extras": [],
+     "params": {
+      "p_plaf_ret": 3375000,
+      "p_plaf_pf": 70000,
+      "p_plaf_at": 75000,
+      "p_ret_s": 6.3,
+      "p_ret_p": 7.7,
+      "p_pf": 5,
+      "p_mat": 0.75,
+      "p_at": 2,
+      "p_cmu_s": 500,
+      "p_cmu_p": 500
+     }
+    }
+   }
+  },
+  {
+   "id": "GG-BS-202610-00012",
+   "seq": 12,
+   "type": "stagiaire",
+   "periode": "2026-10",
+   "personId": "pmv9ixzo72x3x",
+   "nom": "N'GORAN AHOU ANGE DESIREE",
+   "matricule": "MAT-GEN-AN001",
+   "brut": 80000,
+   "net": 80000,
+   "emisLe": "2026-10-15T16:26:36.028Z",
+   "snapshot": {
+    "type": "stagiaire",
+    "p": {
+     "statut": "Actif",
+     "sal_nom": "N'GORAN AHOU ANGE DESIREE",
+     "sal_matricule": "MAT-GEN-AN001",
+     "sal_cnps": "",
+     "sal_poste": "Dev IT",
+     "sal_dept": "Informatique et Systèmes d'Information",
+     "sal_adresse": "Abidjan Abobo ",
+     "sal_tel": "+225 07 48 30 01 11",
+     "sal_mail": "desiree@genius.ci",
+     "per_mode": "Espèces",
+     "per_banque": "",
+     "sal_categorie": "",
+     "sal_contrat": "CDI",
+     "sal_fin_contrat": "",
+     "sal_embauche": "2026-09-14",
+     "sal_situation": "Célibataire",
+     "sal_enfants": "0",
+     "cmu_pers": "1",
+     "cg_ant": "0",
+     "stg_type": "Stage de qualification",
+     "stg_debut": "2026-09-14",
+     "stg_fin": "2026-12-14",
+     "stg_ecole": "",
+     "stg_tuteur": "",
+     "base": "0"
+    },
+    "lists": {
+     "stg": [
+      {
+       "l": "Indemnité de stage",
+       "m": 80000
+      }
+     ],
+     "imp": []
+    },
+    "m": {
+     "per_mois": "2026-10",
+     "per_paiement": "2026-10-15",
+     "per_mode": "Espèces",
+     "per_banque": "",
+     "its": "0",
+     "avance": "0",
+     "acompte": "0",
+     "autre_lib": "Autre retenue",
+     "autre_mt": "0",
+     "jours": "30",
+     "cg_ant": "0",
+     "cg_pris": "0"
+    },
+    "co": {
+     "fields": {
+      "emp_nom": "GENIUS GROUPS SAS",
+      "emp_adresse": "Abidjan, Côte d'Ivoire",
+      "emp_tel": "0704750465",
+      "emp_mail": "hello@genius.ci",
+      "emp_rccm": "CI-ABJ-03-2025-B17-00081",
+      "emp_ncc": "2504566S",
+      "emp_cnps": ""
+     },
+     "extras": [],
+     "params": {
+      "p_plaf_ret": 3375000,
+      "p_plaf_pf": 70000,
+      "p_plaf_at": 75000,
+      "p_ret_s": 6.3,
+      "p_ret_p": 7.7,
+      "p_pf": 5,
+      "p_mat": 0.75,
+      "p_at": 2,
+      "p_cmu_s": 500,
+      "p_cmu_p": 500
+     }
+    }
+   }
+  },
+  {
+   "id": "GG-BS-202610-00013",
+   "seq": 13,
+   "type": "stagiaire",
+   "periode": "2026-10",
+   "personId": "pmv9ixzo9wwge",
+   "nom": "SALA MANOU ",
+   "matricule": "MAT-GEN-MS001",
+   "brut": 100000,
+   "net": 100000,
+   "emisLe": "2026-10-15T16:32:21.352Z",
+   "snapshot": {
+    "type": "stagiaire",
+    "p": {
+     "statut": "Actif",
+     "sal_nom": "SALA MANOU ",
+     "sal_matricule": "MAT-GEN-MS001",
+     "sal_cnps": "",
+     "sal_poste": "MERCHANT ONBORDING & COMPLIANCE",
+     "sal_dept": "Communication et Vente",
+     "sal_adresse": "Abidjan Cocody Faya  ",
+     "sal_tel": "+225 07 09 95 82 83",
+     "sal_mail": "sala@genius.ci",
+     "per_mode": "Espèces",
+     "per_banque": "",
+     "sal_categorie": "",
+     "sal_contrat": "CDI",
+     "sal_fin_contrat": "",
+     "sal_embauche": "2026-03-23",
+     "sal_situation": "Célibataire",
+     "sal_enfants": "0",
+     "cmu_pers": "1",
+     "cg_ant": "0",
+     "stg_type": "Stage école",
+     "stg_debut": "2026-03-23",
+     "stg_fin": "",
+     "stg_ecole": "",
+     "stg_tuteur": "",
+     "base": "0"
+    },
+    "lists": {
+     "stg": [
+      {
+       "l": "Indemnité de stage",
+       "m": 100000
+      }
+     ],
+     "imp": []
+    },
+    "m": {
+     "per_mois": "2026-10",
+     "per_paiement": "2026-10-15",
+     "per_mode": "Espèces",
+     "per_banque": "",
+     "its": "0",
+     "avance": "0",
+     "acompte": "0",
+     "autre_lib": "Autre retenue",
+     "autre_mt": "0",
+     "jours": "30",
+     "cg_ant": "0",
+     "cg_pris": "0"
+    },
+    "co": {
+     "fields": {
+      "emp_nom": "GENIUS GROUPS SAS",
+      "emp_adresse": "Abidjan, Côte d'Ivoire",
+      "emp_tel": "0704750465",
+      "emp_mail": "hello@genius.ci",
+      "emp_rccm": "CI-ABJ-03-2025-B17-00081",
+      "emp_ncc": "2504566S",
+      "emp_cnps": ""
+     },
+     "extras": [],
+     "params": {
+      "p_plaf_ret": 3375000,
+      "p_plaf_pf": 70000,
+      "p_plaf_at": 75000,
+      "p_ret_s": 6.3,
+      "p_ret_p": 7.7,
+      "p_pf": 5,
+      "p_mat": 0.75,
+      "p_at": 2,
+      "p_cmu_s": 500,
+      "p_cmu_p": 500
+     }
+    }
+   }
+  },
+  {
+   "id": "GG-BS-202610-00015",
+   "seq": 15,
+   "type": "stagiaire",
+   "periode": "2026-10",
+   "personId": "pmv9ixzobyz2y",
+   "nom": "SOSSIE ESMON SEMANDE ",
+   "matricule": "MAT-GEN-ES001",
+   "brut": 80000,
+   "net": 80000,
+   "emisLe": "2026-10-15T16:34:44.722Z",
+   "snapshot": {
+    "type": "stagiaire",
+    "p": {
+     "statut": "Actif",
+     "sal_nom": "SOSSIE ESMON SEMANDE ",
+     "sal_matricule": "MAT-GEN-ES001",
+     "sal_cnps": "",
+     "sal_poste": "Dev IT",
+     "sal_dept": "Informatique et Systèmes d'Information",
+     "sal_adresse": "Abidjan Bingerville ",
+     "sal_tel": "0595083334",
+     "sal_mail": "esmon.sossie@epitech.eu",
+     "per_mode": "Espèces",
+     "per_banque": "",
+     "sal_categorie": "",
+     "sal_contrat": "CDI",
+     "sal_fin_contrat": "",
+     "sal_embauche": "2026-09-09",
+     "sal_situation": "Célibataire",
+     "sal_enfants": "0",
+     "cmu_pers": "1",
+     "cg_ant": "0",
+     "stg_type": "Stage de qualification",
+     "stg_debut": "2026-09-09",
+     "stg_fin": "",
+     "stg_ecole": "",
+     "stg_tuteur": "",
+     "base": "50000"
+    },
+    "lists": {
+     "stg": [
+      {
+       "l": "Indemnité de stage",
+       "m": 80000
+      }
+     ],
+     "imp": []
+    },
+    "m": {
+     "per_mois": "2026-10",
+     "per_paiement": "2026-10-15",
+     "per_mode": "Espèces",
+     "per_banque": "",
+     "its": "0",
+     "avance": "0",
+     "acompte": "0",
+     "autre_lib": "Autre retenue",
+     "autre_mt": "0",
+     "jours": "30",
+     "cg_ant": "0",
+     "cg_pris": "0"
+    },
+    "co": {
+     "fields": {
+      "emp_nom": "GENIUS GROUPS SAS",
+      "emp_adresse": "Abidjan, Côte d'Ivoire",
+      "emp_tel": "0704750465",
+      "emp_mail": "hello@genius.ci",
+      "emp_rccm": "CI-ABJ-03-2025-B17-00081",
+      "emp_ncc": "2504566S",
+      "emp_cnps": ""
+     },
+     "extras": [],
+     "params": {
+      "p_plaf_ret": 3375000,
+      "p_plaf_pf": 70000,
+      "p_plaf_at": 75000,
+      "p_ret_s": 6.3,
+      "p_ret_p": 7.7,
+      "p_pf": 5,
+      "p_mat": 0.75,
+      "p_at": 2,
+      "p_cmu_s": 500,
+      "p_cmu_p": 500
+     }
+    }
+   }
+  },
+  {
+   "id": "GG-BS-202610-00016",
+   "seq": 16,
+   "type": "stagiaire",
+   "periode": "2026-10",
+   "personId": "pmv9ixzoeonmf",
+   "nom": "TANO ANIMAN MARCLAINE OCEANE NYORAI ",
+   "matricule": "MAT-GEN-AT001",
+   "brut": 80000,
+   "net": 80000,
+   "emisLe": "2026-10-15T16:36:17.982Z",
+   "snapshot": {
+    "type": "stagiaire",
+    "p": {
+     "statut": "Actif",
+     "sal_nom": "TANO ANIMAN MARCLAINE OCEANE NYORAI ",
+     "sal_matricule": "MAT-GEN-AT001",
+     "sal_cnps": "",
+     "sal_poste": "SUPPORT CLIENT",
+     "sal_dept": "Communication et Vente",
+     "sal_adresse": "Abidjan Bingerville ",
+     "sal_tel": "+225 07 67 48 40 01",
+     "sal_mail": "tanonelly7@gmail.com",
+     "per_mode": "Espèces",
+     "per_banque": "",
+     "sal_categorie": "",
+     "sal_contrat": "CDI",
+     "sal_fin_contrat": "",
+     "sal_embauche": "2026-09-21",
+     "sal_situation": "Célibataire",
+     "sal_enfants": "0",
+     "cmu_pers": "1",
+     "cg_ant": "0",
+     "stg_type": "Stage de qualification",
+     "stg_debut": "2026-09-21",
+     "stg_fin": "2026-12-21",
+     "stg_ecole": "",
+     "stg_tuteur": "",
+     "base": "0"
+    },
+    "lists": {
+     "stg": [
+      {
+       "l": "Indemnité de stage",
+       "m": 80000
+      }
+     ],
+     "imp": []
+    },
+    "m": {
+     "per_mois": "2026-10",
+     "per_paiement": "2026-10-15",
+     "per_mode": "Espèces",
+     "per_banque": "",
+     "its": "0",
+     "avance": "0",
+     "acompte": "0",
+     "autre_lib": "Autre retenue",
+     "autre_mt": "0",
+     "jours": "30",
+     "cg_ant": "0",
+     "cg_pris": "0"
+    },
+    "co": {
+     "fields": {
+      "emp_nom": "GENIUS GROUPS SAS",
+      "emp_adresse": "Abidjan, Côte d'Ivoire",
+      "emp_tel": "0704750465",
+      "emp_mail": "hello@genius.ci",
+      "emp_rccm": "CI-ABJ-03-2025-B17-00081",
+      "emp_ncc": "2504566S",
+      "emp_cnps": ""
+     },
+     "extras": [],
+     "params": {
+      "p_plaf_ret": 3375000,
+      "p_plaf_pf": 70000,
+      "p_plaf_at": 75000,
+      "p_ret_s": 6.3,
+      "p_ret_p": 7.7,
+      "p_pf": 5,
+      "p_mat": 0.75,
+      "p_at": 2,
+      "p_cmu_s": 500,
+      "p_cmu_p": 500
+     }
+    }
+   }
+  },
+  {
+   "id": "GG-BS-202610-00017",
+   "seq": 17,
+   "type": "stagiaire",
+   "periode": "2026-10",
+   "personId": "pmv9ixzojizjb",
+   "nom": "YAO MOYE ELIOTT KENAN ",
+   "matricule": "MAT-GEN-MY001",
+   "brut": 100000,
+   "net": 100000,
+   "emisLe": "2026-10-15T16:40:03.489Z",
+   "snapshot": {
+    "type": "stagiaire",
+    "p": {
+     "statut": "Actif",
+     "sal_nom": "YAO MOYE ELIOTT KENAN ",
+     "sal_matricule": "MAT-GEN-MY001",
+     "sal_cnps": "",
+     "sal_poste": "Dev IT",
+     "sal_dept": "Informatique et Systèmes d'Information",
+     "sal_adresse": "Abidjan Yopougon ",
+     "sal_tel": "+225 01 71 92 52 04",
+     "sal_mail": "eliott@genius.com",
+     "per_mode": "Virement bancaire",
+     "per_banque": "",
+     "sal_categorie": "",
+     "sal_contrat": "CDI",
+     "sal_fin_contrat": "",
+     "sal_embauche": "2026-03-30",
+     "sal_situation": "Célibataire",
+     "sal_enfants": "0",
+     "cmu_pers": "1",
+     "cg_ant": "0",
+     "stg_type": "Stage de qualification",
+     "stg_debut": "2026-03-30",
+     "stg_fin": "",
+     "stg_ecole": "",
+     "stg_tuteur": "",
+     "base": "0"
+    },
+    "lists": {
+     "stg": [
+      {
+       "l": "Indemnité de stage",
+       "m": 100000
+      }
+     ],
+     "imp": []
+    },
+    "m": {
+     "per_mois": "2026-10",
+     "per_paiement": "2026-10-15",
+     "per_mode": "Virement bancaire",
+     "per_banque": "",
+     "its": "0",
+     "avance": "0",
+     "acompte": "0",
+     "autre_lib": "Autre retenue",
+     "autre_mt": "0",
+     "jours": "30",
+     "cg_ant": "0",
+     "cg_pris": "0"
+    },
+    "co": {
+     "fields": {
+      "emp_nom": "GENIUS GROUPS SAS",
+      "emp_adresse": "Abidjan, Côte d'Ivoire",
+      "emp_tel": "0704750465",
+      "emp_mail": "hello@genius.ci",
+      "emp_rccm": "CI-ABJ-03-2025-B17-00081",
+      "emp_ncc": "2504566S",
+      "emp_cnps": ""
+     },
+     "extras": [],
+     "params": {
+      "p_plaf_ret": 3375000,
+      "p_plaf_pf": 70000,
+      "p_plaf_at": 75000,
+      "p_ret_s": 6.3,
+      "p_ret_p": 7.7,
+      "p_pf": 5,
+      "p_mat": 0.75,
+      "p_at": 2,
+      "p_cmu_s": 500,
+      "p_cmu_p": 500
+     }
+    }
+   }
+  },
+  {
+   "id": "GG-BS-202610-00018",
+   "seq": 18,
+   "type": "stagiaire",
+   "periode": "2026-10",
+   "personId": "pmv9ixzon5a3b",
+   "nom": "ZOKOU LOUSSOUKO RUBEN",
+   "matricule": "MAT-GEN-LZ001",
+   "brut": 80000,
+   "net": 80000,
+   "emisLe": "2026-10-15T16:40:41.370Z",
+   "snapshot": {
+    "type": "stagiaire",
+    "p": {
+     "statut": "Actif",
+     "sal_nom": "ZOKOU LOUSSOUKO RUBEN",
+     "sal_matricule": "MAT-GEN-LZ001",
+     "sal_cnps": "",
+     "sal_poste": "GRAPHIC DESIGNER",
+     "sal_dept": "Communication et Vente",
+     "sal_adresse": "Abidjan Cocody Faya ",
+     "sal_tel": "+225 05 08 16 94 03",
+     "sal_mail": "ruben@genius.ci",
+     "per_mode": "Espèces",
+     "per_banque": "",
+     "sal_categorie": "",
+     "sal_contrat": "CDI",
+     "sal_fin_contrat": "",
+     "sal_embauche": "2026-09-14",
+     "sal_situation": "Célibataire",
+     "sal_enfants": "0",
+     "cmu_pers": "1",
+     "cg_ant": "0",
+     "stg_type": "Stage école",
+     "stg_debut": "2026-09-14",
+     "stg_fin": "2027-03-14",
+     "stg_ecole": "",
+     "stg_tuteur": "",
+     "base": "0"
+    },
+    "lists": {
+     "stg": [
+      {
+       "l": "Indemnité de stage",
+       "m": 80000
+      }
+     ],
+     "imp": []
+    },
+    "m": {
+     "per_mois": "2026-10",
+     "per_paiement": "2026-10-15",
+     "per_mode": "Espèces",
+     "per_banque": "",
+     "its": "0",
+     "avance": "0",
+     "acompte": "0",
+     "autre_lib": "Autre retenue",
+     "autre_mt": "0",
+     "jours": "30",
+     "cg_ant": "0",
+     "cg_pris": "0"
+    },
+    "co": {
+     "fields": {
+      "emp_nom": "GENIUS GROUPS SAS",
+      "emp_adresse": "Abidjan, Côte d'Ivoire",
+      "emp_tel": "0704750465",
+      "emp_mail": "hello@genius.ci",
+      "emp_rccm": "CI-ABJ-03-2025-B17-00081",
+      "emp_ncc": "2504566S",
+      "emp_cnps": ""
+     },
+     "extras": [],
+     "params": {
+      "p_plaf_ret": 3375000,
+      "p_plaf_pf": 70000,
+      "p_plaf_at": 75000,
+      "p_ret_s": 6.3,
+      "p_ret_p": 7.7,
+      "p_pf": 5,
+      "p_mat": 0.75,
+      "p_at": 2,
+      "p_cmu_s": 500,
+      "p_cmu_p": 500
+     }
+    }
+   }
+  },
+  {
+   "id": "GG-BS-202610-00019",
+   "seq": 19,
+   "type": "stagiaire",
+   "periode": "2026-10",
+   "personId": "pmv9ixzoqrwdw",
+   "nom": "ZON DJIHITRMOU CINDY STEPHANIE ",
+   "matricule": "MAT-GEN-DZ001",
+   "brut": 80000,
+   "net": 80000,
+   "emisLe": "2026-10-15T16:42:02.426Z",
+   "snapshot": {
+    "type": "stagiaire",
+    "p": {
+     "statut": "Actif",
+     "sal_nom": "ZON DJIHITRMOU CINDY STEPHANIE ",
+     "sal_matricule": "MAT-GEN-DZ001",
+     "sal_cnps": "",
+     "sal_poste": "CHARGEE DES AFFAIRES JURIDIQUES CONFORMITE ET ACCOMPAGNEMENT DES ENTREPRISES",
+     "sal_dept": "Direction Générale",
+     "sal_adresse": "Abidjan Yopougon ",
+     "sal_tel": "+225 07 13 79 86 03",
+     "sal_mail": "cindy@genius.ci",
+     "per_mode": "Virement bancaire",
+     "per_banque": "",
+     "sal_categorie": "",
+     "sal_contrat": "CDI",
+     "sal_fin_contrat": "",
+     "sal_embauche": "2026-09-16",
+     "sal_situation": "Célibataire",
+     "sal_enfants": "0",
+     "cmu_pers": "1",
+     "cg_ant": "0",
+     "stg_type": "Stage de qualification",
+     "stg_debut": "2026-09-16",
+     "stg_fin": "2027-03-16",
+     "stg_ecole": "",
+     "stg_tuteur": "",
+     "base": "0"
+    },
+    "lists": {
+     "stg": [
+      {
+       "l": "Indemnité de stage",
+       "m": 80000
+      }
+     ],
+     "imp": []
+    },
+    "m": {
+     "per_mois": "2026-10",
+     "per_paiement": "2026-10-15",
+     "per_mode": "Virement bancaire",
+     "per_banque": "",
+     "its": "0",
+     "avance": "0",
+     "acompte": "0",
+     "autre_lib": "Autre retenue",
+     "autre_mt": "0",
+     "jours": "30",
+     "cg_ant": "0",
+     "cg_pris": "0"
+    },
+    "co": {
+     "fields": {
+      "emp_nom": "GENIUS GROUPS SAS",
+      "emp_adresse": "Abidjan, Côte d'Ivoire",
+      "emp_tel": "0704750465",
+      "emp_mail": "hello@genius.ci",
+      "emp_rccm": "CI-ABJ-03-2025-B17-00081",
+      "emp_ncc": "2504566S",
+      "emp_cnps": ""
+     },
+     "extras": [],
+     "params": {
+      "p_plaf_ret": 3375000,
+      "p_plaf_pf": 70000,
+      "p_plaf_at": 75000,
+      "p_ret_s": 6.3,
+      "p_ret_p": 7.7,
+      "p_pf": 5,
+      "p_mat": 0.75,
+      "p_at": 2,
+      "p_cmu_s": 500,
+      "p_cmu_p": 500
+     }
+    }
+   }
+  },
+  {
+   "id": "GG-BP-202610-00021",
+   "seq": 21,
+   "type": "salarie",
+   "periode": "2026-10",
+   "personId": "pmv9gqas47p3s",
+   "nom": "YAPO GRACE NOHA ",
+   "matricule": "MAT-GEN-GY001",
+   "brut": 100000,
+   "net": 89200,
+   "emisLe": "2026-10-15T16:56:12.271Z",
+   "snapshot": {
+    "type": "salarie",
+    "p": {
+     "statut": "Actif",
+     "sal_nom": "YAPO GRACE NOHA ",
+     "sal_matricule": "MAT-GEN-GY001",
+     "sal_cnps": "",
+     "sal_poste": "CEO ASSOCIATIVE TECHNOLOGY",
+     "sal_dept": "Direction Générale",
+     "sal_adresse": "Abidjan Adjamé Payet ",
+     "sal_tel": "0758075326",
+     "sal_mail": "yapograce262@gmail.com",
+     "per_mode": "Espèces",
+     "per_banque": "",
+     "sal_categorie": "",
+     "sal_contrat": "CDD",
+     "sal_fin_contrat": "2027-10-01",
+     "sal_embauche": "2026-10-01",
+     "sal_situation": "Célibataire",
+     "sal_enfants": "0",
+     "cmu_pers": "1",
+     "cg_ant": "2.2",
+     "stg_type": "Stage école",
+     "stg_debut": "",
+     "stg_fin": "",
+     "stg_ecole": "",
+     "stg_tuteur": "",
+     "base": "100000"
+    },
+    "lists": {
+     "comp": [
+      {
+       "l": "Sursalaire",
+       "m": 0
+      }
+     ],
+     "ind": [
+      {
+       "l": "Indemnité de transport",
+       "m": 0
+      }
+     ],
+     "imp": []
+    },
+    "m": {
+     "per_mois": "2026-10",
+     "per_paiement": "2026-10-15",
+     "per_mode": "Espèces",
+     "per_banque": "",
+     "its": "4000",
+     "avance": "0",
+     "acompte": "0",
+     "autre_lib": "Autre retenue",
+     "autre_mt": "0",
+     "jours": "20",
+     "cg_ant": "2.2",
+     "cg_pris": "0"
+    },
+    "co": {
+     "fields": {
+      "emp_nom": "GENIUS GROUPS SAS",
+      "emp_adresse": "Abidjan, Côte d'Ivoire",
+      "emp_tel": "0704750465",
+      "emp_mail": "hello@genius.ci",
+      "emp_rccm": "CI-ABJ-03-2025-B17-00081",
+      "emp_ncc": "2504566S",
+      "emp_cnps": ""
+     },
+     "extras": [],
+     "params": {
+      "p_plaf_ret": 3375000,
+      "p_plaf_pf": 70000,
+      "p_plaf_at": 75000,
+      "p_ret_s": 6.3,
+      "p_ret_p": 7.7,
+      "p_pf": 5,
+      "p_mat": 0.75,
+      "p_at": 2,
+      "p_cmu_s": 500,
+      "p_cmu_p": 500
+     }
+    }
+   }
+  },
+  {
+   "id": "GG-BS-202610-00022",
+   "seq": 22,
+   "type": "stagiaire",
+   "periode": "2026-10",
+   "personId": "pmv9ixznw1dl6",
+   "nom": "AMAND WADJA MOBIO EMMANUEL ",
+   "matricule": "MAT-GEN-WA001",
+   "brut": 100000,
+   "net": 100000,
+   "emisLe": "2026-10-15T16:58:14.782Z",
+   "snapshot": {
+    "type": "stagiaire",
+    "p": {
+     "statut": "Actif",
+     "sal_nom": "AMAND WADJA MOBIO EMMANUEL ",
+     "sal_matricule": "MAT-GEN-WA001",
+     "sal_cnps": "",
+     "sal_poste": "PRODUCT ANALYST et BUSINESS ANALYST",
+     "sal_dept": "Communication et Vente",
+     "sal_adresse": "Abidjan Port-Bouet",
+     "sal_tel": "+225 05 75 37 80 59",
+     "sal_mail": "emmanuel@genius.ci",
+     "per_mode": "Espèces",
+     "per_banque": "",
+     "sal_categorie": "",
+     "sal_contrat": "CDI",
+     "sal_fin_contrat": "",
+     "sal_embauche": "2026-03-02",
+     "sal_situation": "Célibataire",
+     "sal_enfants": "0",
+     "cmu_pers": "1",
+     "cg_ant": "0",
+     "stg_type": "Stage de qualification",
+     "stg_debut": "",
+     "stg_fin": "",
+     "stg_ecole": "",
+     "stg_tuteur": "",
+     "base": "0"
+    },
+    "lists": {
+     "stg": [
+      {
+       "l": "Indemnité de stage",
+       "m": 100000
+      }
+     ],
+     "imp": []
+    },
+    "m": {
+     "per_mois": "2026-10",
+     "per_paiement": "2026-10-15",
+     "per_mode": "Espèces",
+     "per_banque": "",
+     "its": "0",
+     "avance": "0",
+     "acompte": "0",
+     "autre_lib": "Autre retenue",
+     "autre_mt": "0",
+     "jours": "30",
+     "cg_ant": "0",
+     "cg_pris": "0"
+    },
+    "co": {
+     "fields": {
+      "emp_nom": "GENIUS GROUPS SAS",
+      "emp_adresse": "Abidjan, Côte d'Ivoire",
+      "emp_tel": "0704750465",
+      "emp_mail": "hello@genius.ci",
+      "emp_rccm": "CI-ABJ-03-2025-B17-00081",
+      "emp_ncc": "2504566S",
+      "emp_cnps": ""
+     },
+     "extras": [],
+     "params": {
+      "p_plaf_ret": 3375000,
+      "p_plaf_pf": 70000,
+      "p_plaf_at": 75000,
+      "p_ret_s": 6.3,
+      "p_ret_p": 7.7,
+      "p_pf": 5,
+      "p_mat": 0.75,
+      "p_at": 2,
+      "p_cmu_s": 500,
+      "p_cmu_p": 500
+     }
+    }
+   }
+  },
+  {
+   "id": "GG-BS-202610-00023",
+   "seq": 23,
+   "type": "stagiaire",
+   "periode": "2026-10",
+   "personId": "pmv9ixzo3o5oq",
+   "nom": "LOUA RUTH LISANDRE",
+   "matricule": "MAT-GEN-RL001",
+   "brut": 80000,
+   "net": 80000,
+   "emisLe": "2026-10-15T18:03:34.796Z",
+   "snapshot": {
+    "type": "stagiaire",
+    "p": {
+     "statut": "Actif",
+     "sal_nom": "LOUA RUTH LISANDRE",
+     "sal_matricule": "MAT-GEN-RL001",
+     "sal_cnps": "",
+     "sal_poste": "CONTENT CREATOR & MARKETING",
+     "sal_dept": "Communication et Vente",
+     "sal_adresse": "Abidjan Songon ",
+     "sal_tel": "+225 07 14 41 68 02",
+     "sal_mail": "lisandre@genius.ci",
+     "per_mode": "Espèces",
+     "per_banque": "",
+     "sal_categorie": "",
+     "sal_contrat": "CDI",
+     "sal_fin_contrat": "",
+     "sal_embauche": "2026-09-15",
+     "sal_situation": "Célibataire",
+     "sal_enfants": "0",
+     "cmu_pers": "1",
+     "cg_ant": "0",
+     "stg_type": "Stage école",
+     "stg_debut": "2026-09-15",
+     "stg_fin": "2027-03-15",
+     "stg_ecole": "",
+     "stg_tuteur": "",
+     "base": "0"
+    },
+    "lists": {
+     "stg": [
+      {
+       "l": "Indemnité de stage",
+       "m": 80000
+      }
+     ],
+     "imp": []
+    },
+    "m": {
+     "per_mois": "2026-10",
+     "per_paiement": "2026-10-15",
+     "per_mode": "Espèces",
+     "per_banque": "",
+     "its": "0",
+     "avance": "0",
+     "acompte": "0",
+     "autre_lib": "Autre retenue",
+     "autre_mt": "0",
+     "jours": "30",
+     "cg_ant": "0",
+     "cg_pris": "0"
+    },
+    "co": {
+     "fields": {
+      "emp_nom": "GENIUS GROUPS SAS",
+      "emp_adresse": "Abidjan, Côte d'Ivoire",
+      "emp_tel": "0704750465",
+      "emp_mail": "hello@genius.ci",
+      "emp_rccm": "CI-ABJ-03-2025-B17-00081",
+      "emp_ncc": "2504566S",
+      "emp_cnps": ""
+     },
+     "extras": [],
+     "params": {
+      "p_plaf_ret": 3375000,
+      "p_plaf_pf": 70000,
+      "p_plaf_at": 75000,
+      "p_ret_s": 6.3,
+      "p_ret_p": 7.7,
+      "p_pf": 5,
+      "p_mat": 0.75,
+      "p_at": 2,
+      "p_cmu_s": 500,
+      "p_cmu_p": 500
+     }
+    }
+   }
+  },
+  {
+   "id": "GG-BS-202610-00024",
+   "seq": 24,
+   "type": "stagiaire",
+   "periode": "2026-10",
+   "personId": "pmv9ixznzw3qt",
+   "nom": "KOFFI BAH HANS DORGELES",
+   "matricule": "MAT-GEN-BK001",
+   "brut": 70000,
+   "net": 70000,
+   "emisLe": "2026-10-15T18:05:14.071Z",
+   "snapshot": {
+    "type": "stagiaire",
+    "p": {
+     "statut": "Actif",
+     "sal_nom": "KOFFI BAH HANS DORGELES",
+     "sal_matricule": "MAT-GEN-BK001",
+     "sal_cnps": "",
+     "sal_poste": "ACCOUNT ANALYSTE",
+     "sal_dept": "Direction Générale",
+     "sal_adresse": "Abidjan Yopougon Ananeraie",
+     "sal_tel": "+225 07 67 56 65 73",
+     "sal_mail": "hans@genius.ci",
+     "per_mode": "Virement bancaire",
+     "per_banque": "",
+     "sal_categorie": "",
+     "sal_contrat": "CDI",
+     "sal_fin_contrat": "",
+     "sal_embauche": "2026-09-07",
+     "sal_situation": "Célibataire",
+     "sal_enfants": "0",
+     "cmu_pers": "1",
+     "cg_ant": "0",
+     "stg_type": "Stage école",
+     "stg_debut": "2026-09-07",
+     "stg_fin": "2027-03-07",
+     "stg_ecole": "",
+     "stg_tuteur": "",
+     "base": "0"
+    },
+    "lists": {
+     "stg": [
+      {
+       "l": "Indemnité de stage",
+       "m": 70000
+      }
+     ],
+     "imp": []
+    },
+    "m": {
+     "per_mois": "2026-10",
+     "per_paiement": "2026-10-15",
+     "per_mode": "Virement bancaire",
+     "per_banque": "",
+     "its": "0",
+     "avance": "0",
+     "acompte": "0",
+     "autre_lib": "Autre retenue",
+     "autre_mt": "0",
+     "jours": "30",
+     "cg_ant": "0",
+     "cg_pris": "0"
+    },
+    "co": {
+     "fields": {
+      "emp_nom": "GENIUS GROUPS SAS",
+      "emp_adresse": "Abidjan, Côte d'Ivoire",
+      "emp_tel": "0704750465",
+      "emp_mail": "hello@genius.ci",
+      "emp_rccm": "CI-ABJ-03-2025-B17-00081",
+      "emp_ncc": "2504566S",
+      "emp_cnps": ""
+     },
+     "extras": [],
+     "params": {
+      "p_plaf_ret": 3375000,
+      "p_plaf_pf": 70000,
+      "p_plaf_at": 75000,
+      "p_ret_s": 6.3,
+      "p_ret_p": 7.7,
+      "p_pf": 5,
+      "p_mat": 0.75,
+      "p_at": 2,
+      "p_cmu_s": 500,
+      "p_cmu_p": 500
+     }
+    }
+   }
+  }
+ ]
+}

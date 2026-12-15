@@ -1,0 +1,1288 @@
+{
+ "format": "genius-paie-artifact",
+ "version": 1,
+ "exportedAt": "2026-10-16",
+ "company": {
+  "extras": [],
+  "fields": {
+   "emp_adresse": "Abidjan, Côte d'Ivoire",
+   "emp_cnps": "",
+   "emp_mail": "geniusgroups.ci@gmail.com",
+   "emp_ncc": "12987643728903I235849J",
+   "emp_nom": "GENIUS GROUPS SAS",
+   "emp_rccm": "ANNISG",
+   "emp_tel": "14122588"
+  },
+  "logo": null,
+  "params": {
+   "p_at": 2,
+   "p_cmu_p": 500,
+   "p_cmu_s": 500,
+   "p_mat": 0.75,
+   "p_pf": 5,
+   "p_plaf_pf": 75000,
+   "p_plaf_ret": 3375000,
+   "p_ret_p": 7.7,
+   "p_ret_s": 6.3
+  }
+ },
+ "persons": [
+  {
+   "id": "0r8waw6vx2umdfgvn5y0",
+   "type": "salarie",
+   "fields": {
+    "base": "0",
+    "cg_ant": "0",
+    "cmu_pers": "1",
+    "per_banque": "",
+    "per_mode": "Virement bancaire",
+    "sal_adresse": "",
+    "sal_categorie": "",
+    "sal_cnps": "",
+    "sal_contrat": "CDI",
+    "sal_dept": "Direction Générale",
+    "sal_embauche": "2026-09-16",
+    "sal_enfants": "0",
+    "sal_fin_contrat": "",
+    "sal_mail": "cindy@genius.ci",
+    "sal_matricule": "MAT-GEN-DZ001",
+    "sal_nom": "ZON",
+    "sal_poste": "CHARGEE DES AFFAIRES JURIDIQUES CONFORMITE ET ACCOMPAGNEMENT DES ENTREPRISES",
+    "sal_situation": "Célibataire",
+    "sal_tel": "+225 07 13 79 86 03",
+    "statut": "Actif",
+    "stg_debut": "",
+    "stg_ecole": "",
+    "stg_fin": "",
+    "stg_tuteur": "",
+    "stg_type": "Stage école"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T12:31:12.964Z"
+  },
+  {
+   "id": "0svck9muqzjvrqbhb2vy",
+   "type": "salarie",
+   "fields": {
+    "base": "0",
+    "cg_ant": "0",
+    "cmu_pers": "1",
+    "per_banque": "",
+    "per_mode": "Virement bancaire",
+    "sal_adresse": "",
+    "sal_categorie": "",
+    "sal_cnps": "",
+    "sal_contrat": "CDI",
+    "sal_dept": "Communication et Vente",
+    "sal_embauche": "2026-03-23",
+    "sal_enfants": "0",
+    "sal_fin_contrat": "",
+    "sal_mail": "sala@genius.ci",
+    "sal_matricule": "MAT-GEN-MS001",
+    "sal_nom": "Sala",
+    "sal_poste": "MERCHANT ONBORDING & COMPLIANCE",
+    "sal_situation": "Célibataire",
+    "sal_tel": "+225 07 09 95 82 83",
+    "statut": "Actif",
+    "stg_debut": "",
+    "stg_ecole": "",
+    "stg_fin": "",
+    "stg_tuteur": "",
+    "stg_type": "Stage école"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T12:31:09.831Z"
+  },
+  {
+   "id": "5brv8grhr23u27jm0gg5",
+   "type": "salarie",
+   "fields": {
+    "base": "0",
+    "cg_ant": "0",
+    "cmu_pers": "1",
+    "per_banque": "",
+    "per_mode": "Virement bancaire",
+    "sal_adresse": "",
+    "sal_categorie": "",
+    "sal_cnps": "",
+    "sal_contrat": "CDI",
+    "sal_dept": "Direction Générale",
+    "sal_embauche": "2025-09-01",
+    "sal_enfants": "0",
+    "sal_fin_contrat": "",
+    "sal_mail": "roxane@genius.ci",
+    "sal_matricule": "MAT-GEN-MR001",
+    "sal_nom": "Roxane",
+    "sal_poste": "Chargée des Opérations",
+    "sal_situation": "Célibataire",
+    "sal_tel": "+225 0707918554",
+    "statut": "Actif",
+    "stg_debut": "",
+    "stg_ecole": "",
+    "stg_fin": "",
+    "stg_tuteur": "",
+    "stg_type": "Stage école"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T12:31:09.426Z"
+  },
+  {
+   "id": "62io86eouk2or9oxynvv",
+   "type": "salarie",
+   "fields": {
+    "base": "0",
+    "cg_ant": "0",
+    "cmu_pers": "1",
+    "per_banque": "",
+    "per_mode": "Virement bancaire",
+    "sal_adresse": "",
+    "sal_categorie": "",
+    "sal_cnps": "",
+    "sal_contrat": "CDI",
+    "sal_dept": "Direction Générale",
+    "sal_embauche": "2026-01-05",
+    "sal_enfants": "0",
+    "sal_fin_contrat": "",
+    "sal_mail": "paul@genius.ci",
+    "sal_matricule": "MAT-GEN-EL001",
+    "sal_nom": "LACINA",
+    "sal_poste": "ANALYSTE COMPTABLE",
+    "sal_situation": "Célibataire",
+    "sal_tel": "+225 07 89 37 64 59",
+    "statut": "Actif",
+    "stg_debut": "",
+    "stg_ecole": "",
+    "stg_fin": "",
+    "stg_tuteur": "",
+    "stg_type": "Stage école"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T12:31:06.522Z"
+  },
+  {
+   "id": "8czw5am7xq1gv972dm15",
+   "type": "salarie",
+   "fields": {
+    "base": "0",
+    "cg_ant": "0",
+    "cmu_pers": "1",
+    "per_banque": "",
+    "per_mode": "Virement bancaire",
+    "sal_adresse": "",
+    "sal_categorie": "",
+    "sal_cnps": "",
+    "sal_contrat": "CDI",
+    "sal_dept": "Communication et Vente",
+    "sal_embauche": "2025-09-01",
+    "sal_enfants": "0",
+    "sal_fin_contrat": "",
+    "sal_mail": "fidel@genius.ci",
+    "sal_matricule": "MAT-GEN-NF001",
+    "sal_nom": "Fidel",
+    "sal_poste": "CPO (Chief Product Officer)",
+    "sal_situation": "Célibataire",
+    "sal_tel": "+225 0787658125",
+    "statut": "Actif",
+    "stg_debut": "",
+    "stg_ecole": "",
+    "stg_fin": "",
+    "stg_tuteur": "",
+    "stg_type": "Stage école"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T12:31:04.089Z"
+  },
+  {
+   "id": "aglns97qjs81i4dyr2r4",
+   "type": "salarie",
+   "fields": {
+    "base": "0",
+    "cg_ant": "0",
+    "cmu_pers": "1",
+    "per_banque": "",
+    "per_mode": "Virement bancaire",
+    "sal_adresse": "",
+    "sal_categorie": "",
+    "sal_cnps": "",
+    "sal_contrat": "CDI",
+    "sal_dept": "Communication et Vente",
+    "sal_embauche": "2025-09-01",
+    "sal_enfants": "0",
+    "sal_fin_contrat": "",
+    "sal_mail": "mbene@genius.ci",
+    "sal_matricule": "MAT-GEN-BM001",
+    "sal_nom": "Mbene",
+    "sal_poste": "CCO (Chief Customer Officer)",
+    "sal_situation": "Célibataire",
+    "sal_tel": "+225 0749516990",
+    "statut": "Actif",
+    "stg_debut": "",
+    "stg_ecole": "",
+    "stg_fin": "",
+    "stg_tuteur": "",
+    "stg_type": "Stage école"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T12:31:08.066Z"
+  },
+  {
+   "id": "cczz1gg534l7xbkcof6m",
+   "type": "salarie",
+   "fields": {
+    "base": "0",
+    "cg_ant": "0",
+    "cmu_pers": "1",
+    "per_banque": "",
+    "per_mode": "Virement bancaire",
+    "sal_adresse": "",
+    "sal_categorie": "",
+    "sal_cnps": "",
+    "sal_contrat": "CDI",
+    "sal_dept": "Informatique et Systèmes d'Information",
+    "sal_embauche": "2025-10-16",
+    "sal_enfants": "0",
+    "sal_fin_contrat": "",
+    "sal_mail": "michael@genius.ci",
+    "sal_matricule": "MAT-GEN-SM001",
+    "sal_nom": "Sialou",
+    "sal_poste": "DEV IT MOBILE LEAD",
+    "sal_situation": "Célibataire",
+    "sal_tel": "+225 07 09 59 79 04",
+    "statut": "Actif",
+    "stg_debut": "",
+    "stg_ecole": "",
+    "stg_fin": "",
+    "stg_tuteur": "",
+    "stg_type": "Stage école"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T12:31:10.207Z"
+  },
+  {
+   "id": "e592qczkqvh143277feb",
+   "type": "salarie",
+   "fields": {
+    "base": "50000",
+    "cg_ant": "0",
+    "cmu_pers": "1",
+    "per_banque": "",
+    "per_mode": "Virement bancaire",
+    "sal_adresse": "",
+    "sal_categorie": "",
+    "sal_cnps": "",
+    "sal_contrat": "CDI",
+    "sal_dept": "Informatique et Systèmes d'Information",
+    "sal_embauche": "2026-09-09",
+    "sal_enfants": "0",
+    "sal_fin_contrat": "",
+    "sal_mail": "esmon.sossie@epitech.eu",
+    "sal_matricule": "MAT-GEN-ES001",
+    "sal_nom": "Sossie",
+    "sal_poste": "Dev IT",
+    "sal_situation": "Célibataire",
+    "sal_tel": "",
+    "statut": "Actif",
+    "stg_debut": "",
+    "stg_ecole": "",
+    "stg_fin": "",
+    "stg_tuteur": "",
+    "stg_type": "Stage école"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T12:31:10.605Z"
+  },
+  {
+   "id": "ff6pp8tagr5xdkuhrkj4",
+   "type": "salarie",
+   "fields": {
+    "base": "0",
+    "cg_ant": "0",
+    "cmu_pers": "1",
+    "per_banque": "",
+    "per_mode": "Virement bancaire",
+    "sal_adresse": "",
+    "sal_categorie": "",
+    "sal_cnps": "",
+    "sal_contrat": "CDI",
+    "sal_dept": "Informatique et Systèmes d'Information",
+    "sal_embauche": "2026-03-30",
+    "sal_enfants": "0",
+    "sal_fin_contrat": "",
+    "sal_mail": "eliott@genius.com",
+    "sal_matricule": "MAT-GEN-MY001",
+    "sal_nom": "Yao",
+    "sal_poste": "Dev IT",
+    "sal_situation": "Célibataire",
+    "sal_tel": "+225 01 71 92 52 04",
+    "statut": "Actif",
+    "stg_debut": "",
+    "stg_ecole": "",
+    "stg_fin": "",
+    "stg_tuteur": "",
+    "stg_type": "Stage école"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T12:31:11.769Z"
+  },
+  {
+   "id": "kfdmcnxzd7yedqju3dxj",
+   "type": "salarie",
+   "fields": {
+    "base": "0",
+    "cg_ant": "0",
+    "cmu_pers": "1",
+    "per_banque": "",
+    "per_mode": "Virement bancaire",
+    "sal_adresse": "",
+    "sal_categorie": "",
+    "sal_cnps": "",
+    "sal_contrat": "CDI",
+    "sal_dept": "Direction Générale",
+    "sal_embauche": "2026-01-05",
+    "sal_enfants": "0",
+    "sal_fin_contrat": "",
+    "sal_mail": "salomonlacina@gmail.com",
+    "sal_matricule": "MAT-GEN-KL001",
+    "sal_nom": "Lacina",
+    "sal_poste": "WALLET OPERATIONS",
+    "sal_situation": "Célibataire",
+    "sal_tel": "+225 07 10 16 00 62",
+    "statut": "Actif",
+    "stg_debut": "",
+    "stg_ecole": "",
+    "stg_fin": "",
+    "stg_tuteur": "",
+    "stg_type": "Stage école"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T12:31:06.931Z"
+  },
+  {
+   "id": "lxaxnpi9j5z3hll5hsxc",
+   "type": "salarie",
+   "fields": {
+    "base": "0",
+    "cg_ant": "0",
+    "cmu_pers": "1",
+    "per_banque": "",
+    "per_mode": "Virement bancaire",
+    "sal_adresse": "",
+    "sal_categorie": "",
+    "sal_cnps": "",
+    "sal_contrat": "CDI",
+    "sal_dept": "Direction Générale",
+    "sal_embauche": "2026-09-07",
+    "sal_enfants": "0",
+    "sal_fin_contrat": "",
+    "sal_mail": "hans@genius.ci",
+    "sal_matricule": "MAT-GEN-BK001",
+    "sal_nom": "KOFFI",
+    "sal_poste": "ACCOUNT ANALYSTE",
+    "sal_situation": "Célibataire",
+    "sal_tel": "+225 07 67 56 65 73",
+    "statut": "Actif",
+    "stg_debut": "",
+    "stg_ecole": "",
+    "stg_fin": "",
+    "stg_tuteur": "",
+    "stg_type": "Stage école"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T12:31:05.324Z"
+  },
+  {
+   "id": "lycybwsakou13fdvlqe3",
+   "type": "stagiaire",
+   "fields": {
+    "base": "0",
+    "cg_ant": "0",
+    "cmu_pers": "1",
+    "per_banque": "",
+    "per_mode": "Espèces",
+    "sal_adresse": "Abidjan Yopougon ",
+    "sal_categorie": "",
+    "sal_cnps": "",
+    "sal_contrat": "CDI",
+    "sal_dept": "Service client ",
+    "sal_embauche": "",
+    "sal_enfants": "0",
+    "sal_mail": "kouad@gmail.com ",
+    "sal_matricule": "GS-011026D",
+    "sal_nom": "KOUA  DAV ",
+    "sal_poste": "Commercial ",
+    "sal_situation": "Célibataire",
+    "sal_tel": "0178908900",
+    "stg_debut": "2026-07-01",
+    "stg_ecole": "UIST ",
+    "stg_fin": "2026-12-01",
+    "stg_tuteur": "MBENE ",
+    "stg_type": "Stage de qualification"
+   },
+   "lists": {
+    "stg": [
+     {
+      "l": "Indemnité de stage",
+      "m": 50000
+     },
+     {
+      "l": "Indemnité de transport ",
+      "m": 10000
+     }
+    ]
+   },
+   "majLe": "2026-10-14T19:35:25.916Z"
+  },
+  {
+   "id": "m2uffuzo0krjndtqdif2",
+   "type": "salarie",
+   "fields": {
+    "base": "0",
+    "cg_ant": "0",
+    "cmu_pers": "1",
+    "per_banque": "",
+    "per_mode": "Virement bancaire",
+    "sal_adresse": "",
+    "sal_categorie": "",
+    "sal_cnps": "",
+    "sal_contrat": "CDI",
+    "sal_dept": "Direction Générale",
+    "sal_embauche": "2025-07-28",
+    "sal_enfants": "0",
+    "sal_fin_contrat": "",
+    "sal_mail": "jeremie@genius.ci",
+    "sal_matricule": "MAT-GEN-NJ001",
+    "sal_nom": "N'da",
+    "sal_poste": "CEO et CTO",
+    "sal_situation": "Célibataire",
+    "sal_tel": "+225 07 05 34 85 29",
+    "statut": "Actif",
+    "stg_debut": "",
+    "stg_ecole": "",
+    "stg_fin": "",
+    "stg_tuteur": "",
+    "stg_type": "Stage école"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T12:31:08.468Z"
+  },
+  {
+   "id": "mlkawdif728wvbk5ykgw",
+   "type": "salarie",
+   "fields": {
+    "base": "0",
+    "cg_ant": "0",
+    "cmu_pers": "1",
+    "per_banque": "",
+    "per_mode": "Virement bancaire",
+    "sal_adresse": "",
+    "sal_categorie": "",
+    "sal_cnps": "",
+    "sal_contrat": "CDI",
+    "sal_dept": "Communication et Vente",
+    "sal_embauche": "2026-09-21",
+    "sal_enfants": "0",
+    "sal_fin_contrat": "",
+    "sal_mail": "tanonelly7@gmail.com",
+    "sal_matricule": "MAT-GEN-AT001",
+    "sal_nom": "Tano",
+    "sal_poste": "SUPPORT CLIENT",
+    "sal_situation": "Célibataire",
+    "sal_tel": "+225 07 67 48 40 01",
+    "statut": "Actif",
+    "stg_debut": "",
+    "stg_ecole": "",
+    "stg_fin": "",
+    "stg_tuteur": "",
+    "stg_type": "Stage école"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T12:31:11.049Z"
+  },
+  {
+   "id": "n123mwq2po8v0ebx73me",
+   "type": "salarie",
+   "fields": {
+    "base": "90000",
+    "cg_ant": "2.2",
+    "cmu_pers": "1",
+    "per_banque": "",
+    "per_mode": "Espèces",
+    "sal_adresse": "Abidjan Abobo",
+    "sal_categorie": "Cadre 1 ",
+    "sal_cnps": "",
+    "sal_contrat": "CDI",
+    "sal_dept": "Tech ",
+    "sal_embauche": "2026-10-01",
+    "sal_enfants": "0",
+    "sal_mail": "mano@gmail.com ",
+    "sal_matricule": "G-011026N",
+    "sal_nom": "yao narcisse ",
+    "sal_poste": "Developpeur ",
+    "sal_situation": "Célibataire",
+    "sal_tel": "0170031824",
+    "stg_debut": "",
+    "stg_ecole": "",
+    "stg_fin": "",
+    "stg_tuteur": "",
+    "stg_type": "Stage école"
+   },
+   "lists": {
+    "comp": [
+     {
+      "l": "Sursalaire",
+      "m": 0
+     }
+    ],
+    "ind": [
+     {
+      "l": "Indemnité de transport",
+      "m": 10000
+     }
+    ]
+   },
+   "majLe": "2026-10-14T19:29:59.290Z"
+  },
+  {
+   "id": "nj672d0aixvgcue73g1o",
+   "type": "salarie",
+   "fields": {
+    "base": "100000",
+    "cg_ant": "0",
+    "cmu_pers": "1",
+    "per_banque": "",
+    "per_mode": "Virement bancaire",
+    "sal_adresse": "",
+    "sal_categorie": "",
+    "sal_cnps": "",
+    "sal_contrat": "CDD",
+    "sal_dept": "Direction Générale",
+    "sal_embauche": "2026-10-01",
+    "sal_enfants": "0",
+    "sal_fin_contrat": "",
+    "sal_mail": "yapograce262@gmail.com",
+    "sal_matricule": "MAT-GEN-GY001",
+    "sal_nom": "Yapo",
+    "sal_poste": "CEO ASSOCIATIVE TECHNOLOGY",
+    "sal_situation": "Célibataire",
+    "sal_tel": "0758075326",
+    "statut": "Actif",
+    "stg_debut": "",
+    "stg_ecole": "",
+    "stg_fin": "",
+    "stg_tuteur": "",
+    "stg_type": "Stage école"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T12:31:12.154Z"
+  },
+  {
+   "id": "ntpneanuyfng3bft5zoi",
+   "type": "salarie",
+   "fields": {
+    "base": "0",
+    "cg_ant": "0",
+    "cmu_pers": "1",
+    "per_banque": "",
+    "per_mode": "Virement bancaire",
+    "sal_adresse": "",
+    "sal_categorie": "",
+    "sal_cnps": "",
+    "sal_contrat": "CDI",
+    "sal_dept": "Communication et Vente",
+    "sal_embauche": "2025-09-01",
+    "sal_enfants": "0",
+    "sal_fin_contrat": "",
+    "sal_mail": "timothee@genius.ci",
+    "sal_matricule": "MAT-GEN-LT001",
+    "sal_nom": "Lacina",
+    "sal_poste": "Digital Manager",
+    "sal_situation": "Célibataire",
+    "sal_tel": "+225 01 01 28 84 56",
+    "statut": "Actif",
+    "stg_debut": "",
+    "stg_ecole": "",
+    "stg_fin": "",
+    "stg_tuteur": "",
+    "stg_type": "Stage école"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T12:31:06.135Z"
+  },
+  {
+   "id": "pvjnyo0b7gg3lu16lk1s",
+   "type": "salarie",
+   "fields": {
+    "base": "0",
+    "cg_ant": "0",
+    "cmu_pers": "1",
+    "per_banque": "",
+    "per_mode": "Virement bancaire",
+    "sal_adresse": "",
+    "sal_categorie": "",
+    "sal_cnps": "",
+    "sal_contrat": "CDI",
+    "sal_dept": "Informatique et Systèmes d'Information",
+    "sal_embauche": "2026-09-14",
+    "sal_enfants": "0",
+    "sal_fin_contrat": "",
+    "sal_mail": "yves@genius.ci",
+    "sal_matricule": "MAT-GEN-YK001",
+    "sal_nom": "KACOU",
+    "sal_poste": "Dev IT",
+    "sal_situation": "Célibataire",
+    "sal_tel": "+225 01 51 20 58 53",
+    "statut": "Actif",
+    "stg_debut": "",
+    "stg_ecole": "",
+    "stg_fin": "",
+    "stg_tuteur": "",
+    "stg_type": "Stage école"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T12:31:04.905Z"
+  },
+  {
+   "id": "qql9fjeftx8vkoecqib3",
+   "type": "salarie",
+   "fields": {
+    "base": "0",
+    "cg_ant": "0",
+    "cmu_pers": "1",
+    "per_banque": "",
+    "per_mode": "Virement bancaire",
+    "sal_adresse": "",
+    "sal_categorie": "",
+    "sal_cnps": "",
+    "sal_contrat": "CDI",
+    "sal_dept": "Communication et Vente",
+    "sal_embauche": "2026-09-15",
+    "sal_enfants": "0",
+    "sal_fin_contrat": "",
+    "sal_mail": "wassa@genius.ci",
+    "sal_matricule": "MAT-GEN-PI001",
+    "sal_nom": "IRIE",
+    "sal_poste": "PRODUCT MANAGER JUNIOR DESIGNER",
+    "sal_situation": "Célibataire",
+    "sal_tel": "+225 07 01 54 93 43",
+    "statut": "Actif",
+    "stg_debut": "",
+    "stg_ecole": "",
+    "stg_fin": "",
+    "stg_tuteur": "",
+    "stg_type": "Stage école"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T12:31:04.484Z"
+  },
+  {
+   "id": "tehrtzhhljv2v1jxbb30",
+   "type": "salarie",
+   "fields": {
+    "base": "0",
+    "cg_ant": "0",
+    "cmu_pers": "1",
+    "per_banque": "",
+    "per_mode": "Virement bancaire",
+    "sal_adresse": "",
+    "sal_categorie": "",
+    "sal_cnps": "",
+    "sal_contrat": "CDI",
+    "sal_dept": "Communication et Vente",
+    "sal_embauche": "2026-09-14",
+    "sal_enfants": "0",
+    "sal_fin_contrat": "",
+    "sal_mail": "ruben@genius.ci",
+    "sal_matricule": "MAT-GEN-LZ001",
+    "sal_nom": "ZOKOU",
+    "sal_poste": "GRAPHIC DESIGNER",
+    "sal_situation": "Célibataire",
+    "sal_tel": "+225 05 08 16 94 03",
+    "statut": "Actif",
+    "stg_debut": "",
+    "stg_ecole": "",
+    "stg_fin": "",
+    "stg_tuteur": "",
+    "stg_type": "Stage école"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T12:31:12.545Z"
+  },
+  {
+   "id": "ul9a6vq7fl785spz2p74",
+   "type": "salarie",
+   "fields": {
+    "base": "0",
+    "cg_ant": "0",
+    "cmu_pers": "1",
+    "per_banque": "",
+    "per_mode": "Virement bancaire",
+    "sal_adresse": "",
+    "sal_categorie": "",
+    "sal_cnps": "",
+    "sal_contrat": "CDI",
+    "sal_dept": "Direction Générale",
+    "sal_embauche": "2026-01-05",
+    "sal_enfants": "0",
+    "sal_fin_contrat": "",
+    "sal_mail": "joseph@genius.ci",
+    "sal_matricule": "MAT-GEN-WA002",
+    "sal_nom": "AMAND",
+    "sal_poste": "WALLET OPERATIONS",
+    "sal_situation": "Célibataire",
+    "sal_tel": "+225 07 17 58 53 83",
+    "statut": "Actif",
+    "stg_debut": "",
+    "stg_ecole": "",
+    "stg_fin": "",
+    "stg_tuteur": "",
+    "stg_type": "Stage école"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T12:31:03.280Z"
+  },
+  {
+   "id": "v0mjtwuvd2z8a2amwcxp",
+   "type": "salarie",
+   "fields": {
+    "base": "0",
+    "cg_ant": "0",
+    "cmu_pers": "1",
+    "per_banque": "",
+    "per_mode": "Virement bancaire",
+    "sal_adresse": "",
+    "sal_categorie": "",
+    "sal_cnps": "",
+    "sal_contrat": "CDI",
+    "sal_dept": "Communication et Vente",
+    "sal_embauche": "2026-03-02",
+    "sal_enfants": "0",
+    "sal_fin_contrat": "",
+    "sal_mail": "emmanuel@genius.ci",
+    "sal_matricule": "MAT-GEN-WA001",
+    "sal_nom": "AMAND",
+    "sal_poste": "PRODUCT ANALYST et BUSINESS ANALYST",
+    "sal_situation": "Célibataire",
+    "sal_tel": "+225 05 75 37 80 59",
+    "statut": "Actif",
+    "stg_debut": "",
+    "stg_ecole": "",
+    "stg_fin": "",
+    "stg_tuteur": "",
+    "stg_type": "Stage école"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T12:31:03.674Z"
+  },
+  {
+   "id": "v5ifwvqb9cnyfcjhmgo9",
+   "type": "salarie",
+   "fields": {
+    "base": "0",
+    "cg_ant": "0",
+    "cmu_pers": "1",
+    "per_banque": "",
+    "per_mode": "Virement bancaire",
+    "sal_adresse": "",
+    "sal_categorie": "",
+    "sal_cnps": "",
+    "sal_contrat": "CDI",
+    "sal_dept": "Informatique et Systèmes d'Information",
+    "sal_embauche": "2025-09-02",
+    "sal_enfants": "0",
+    "sal_fin_contrat": "",
+    "sal_mail": "yao@genius.ci",
+    "sal_matricule": "MAT-GEN-YE001",
+    "sal_nom": "Yao",
+    "sal_poste": "CTO (Chief Technology Officer)",
+    "sal_situation": "Célibataire",
+    "sal_tel": "+225 05 56 98 50 04",
+    "statut": "Actif",
+    "stg_debut": "",
+    "stg_ecole": "",
+    "stg_fin": "",
+    "stg_tuteur": "",
+    "stg_type": "Stage école"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T12:31:11.414Z"
+  },
+  {
+   "id": "vti2g0d3gkmlna4lt525",
+   "type": "salarie",
+   "fields": {
+    "base": "0",
+    "cg_ant": "0",
+    "cmu_pers": "1",
+    "per_banque": "",
+    "per_mode": "Virement bancaire",
+    "sal_adresse": "",
+    "sal_categorie": "",
+    "sal_cnps": "",
+    "sal_contrat": "CDI",
+    "sal_dept": "Communication et Vente",
+    "sal_embauche": "2026-09-15",
+    "sal_enfants": "0",
+    "sal_fin_contrat": "",
+    "sal_mail": "lisandre@genius.ci",
+    "sal_matricule": "MAT-GEN-RL001",
+    "sal_nom": "LOUA",
+    "sal_poste": "CONTENT CREATOR & MARKETING",
+    "sal_situation": "Célibataire",
+    "sal_tel": "+225 07 14 41 68 02",
+    "statut": "Actif",
+    "stg_debut": "",
+    "stg_ecole": "",
+    "stg_fin": "",
+    "stg_tuteur": "",
+    "stg_type": "Stage école"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T12:31:07.331Z"
+  },
+  {
+   "id": "wulnz75ldcw27dc5roq2",
+   "type": "salarie",
+   "fields": {
+    "base": "0",
+    "cg_ant": "0",
+    "cmu_pers": "1",
+    "per_banque": "",
+    "per_mode": "Virement bancaire",
+    "sal_adresse": "",
+    "sal_categorie": "",
+    "sal_cnps": "",
+    "sal_contrat": "CDI",
+    "sal_dept": "Informatique et Systèmes d'Information",
+    "sal_embauche": "2026-04-20",
+    "sal_enfants": "0",
+    "sal_fin_contrat": "",
+    "sal_mail": "christ@genius.ci",
+    "sal_matricule": "MAT-GEN-MK001",
+    "sal_nom": "KOUAME",
+    "sal_poste": "Dev IT",
+    "sal_situation": "Célibataire",
+    "sal_tel": "+225 07 89 59 97 00",
+    "statut": "Actif",
+    "stg_debut": "",
+    "stg_ecole": "",
+    "stg_fin": "",
+    "stg_tuteur": "",
+    "stg_type": "Stage école"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T12:31:05.728Z"
+  },
+  {
+   "id": "xb2147bg65znfpgonhn2",
+   "type": "salarie",
+   "fields": {
+    "base": "0",
+    "cg_ant": "0",
+    "cmu_pers": "1",
+    "per_banque": "",
+    "per_mode": "Virement bancaire",
+    "sal_adresse": "",
+    "sal_categorie": "",
+    "sal_cnps": "",
+    "sal_contrat": "CDI",
+    "sal_dept": "Communication et Vente",
+    "sal_embauche": "2026-09-15",
+    "sal_enfants": "0",
+    "sal_fin_contrat": "",
+    "sal_mail": "assasy@genius.ci",
+    "sal_matricule": "MAT-GEN-AM001",
+    "sal_nom": "M'BRA",
+    "sal_poste": "SUPPORT CLIENT N1 ET GESTION DES RECLAMATIONS",
+    "sal_situation": "Célibataire",
+    "sal_tel": "+225 07 87 41 34 41",
+    "statut": "Actif",
+    "stg_debut": "",
+    "stg_ecole": "",
+    "stg_fin": "",
+    "stg_tuteur": "",
+    "stg_type": "Stage école"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T12:31:07.711Z"
+  },
+  {
+   "id": "yee8dwtwdx46g3siw277",
+   "type": "salarie",
+   "fields": {
+    "base": "0",
+    "cg_ant": "0",
+    "cmu_pers": "1",
+    "per_banque": "",
+    "per_mode": "Virement bancaire",
+    "sal_adresse": "",
+    "sal_categorie": "",
+    "sal_cnps": "",
+    "sal_contrat": "CDI",
+    "sal_dept": "Informatique et Systèmes d'Information",
+    "sal_embauche": "2026-09-14",
+    "sal_enfants": "0",
+    "sal_fin_contrat": "",
+    "sal_mail": "desiree@genius.ci",
+    "sal_matricule": "MAT-GEN-AN001",
+    "sal_nom": "N'GORAN",
+    "sal_poste": "Dev IT",
+    "sal_situation": "Célibataire",
+    "sal_tel": "+225 07 48 30 01 11",
+    "statut": "Actif",
+    "stg_debut": "",
+    "stg_ecole": "",
+    "stg_fin": "",
+    "stg_tuteur": "",
+    "stg_type": "Stage école"
+   },
+   "lists": {
+    "comp": [],
+    "ind": []
+   },
+   "majLe": "2026-10-15T12:31:08.864Z"
+  }
+ ],
+ "bulletins": [
+  {
+   "brut": 100000,
+   "emisLe": "2026-10-14T19:37:49.165Z",
+   "matricule": "G-011026N",
+   "net": 88830,
+   "nom": "yao narcisse ",
+   "periode": "2026-10",
+   "personId": "n123mwq2po8v0ebx73me",
+   "seq": 1,
+   "snapshot": {
+    "co": {
+     "extras": [],
+     "fields": {
+      "emp_adresse": "Abidjan, Côte d'Ivoire",
+      "emp_cnps": "",
+      "emp_mail": "",
+      "emp_ncc": "",
+      "emp_nom": "GENIUS GROUPS SAS",
+      "emp_rccm": "",
+      "emp_tel": ""
+     },
+     "params": {
+      "p_at": 2,
+      "p_cmu_p": 500,
+      "p_cmu_s": 500,
+      "p_mat": 0.75,
+      "p_pf": 5,
+      "p_plaf_pf": 75000,
+      "p_plaf_ret": 3375000,
+      "p_ret_p": 7.7,
+      "p_ret_s": 6.3
+     }
+    },
+    "lists": {
+     "comp": [
+      {
+       "l": "Sursalaire",
+       "m": 0
+      }
+     ],
+     "ind": [
+      {
+       "l": "Indemnité de transport",
+       "m": 10000
+      }
+     ]
+    },
+    "m": {
+     "acompte": "0",
+     "autre_lib": "Autre retenue",
+     "autre_mt": "0",
+     "avance": "0",
+     "cg_ant": "0",
+     "cg_pris": "0",
+     "its": "5000",
+     "jours": "30",
+     "per_banque": "",
+     "per_mode": "Espèces",
+     "per_mois": "2026-10",
+     "per_paiement": "2026-10-31"
+    },
+    "p": {
+     "base": "90000",
+     "cg_ant": "0",
+     "cmu_pers": "1",
+     "per_banque": "",
+     "per_mode": "Espèces",
+     "sal_adresse": "Abidjan Abobo",
+     "sal_categorie": "Cadre 1 ",
+     "sal_cnps": "",
+     "sal_contrat": "CDI",
+     "sal_dept": "Tech ",
+     "sal_embauche": "2026-10-01",
+     "sal_enfants": "0",
+     "sal_mail": "mano@gmail.com ",
+     "sal_matricule": "G-011026N",
+     "sal_nom": "yao narcisse ",
+     "sal_poste": "Developpeur ",
+     "sal_situation": "Célibataire",
+     "sal_tel": "0170031824",
+     "stg_debut": "",
+     "stg_ecole": "",
+     "stg_fin": "",
+     "stg_tuteur": "",
+     "stg_type": "Stage école"
+    },
+    "type": "salarie"
+   },
+   "type": "salarie",
+   "id": "GG-BP-202610-00001"
+  },
+  {
+   "brut": 60000,
+   "emisLe": "2026-10-14T20:09:38.191Z",
+   "matricule": "GS-011026D",
+   "net": 60000,
+   "nom": "KOUA  DAV ",
+   "periode": "2026-09",
+   "personId": "lycybwsakou13fdvlqe3",
+   "seq": 3,
+   "snapshot": {
+    "co": {
+     "extras": [],
+     "fields": {
+      "emp_adresse": "Abidjan, Côte d'Ivoire",
+      "emp_cnps": "",
+      "emp_mail": "geniusgroups.ci@gmail.com",
+      "emp_ncc": "12987643728903I235849J",
+      "emp_nom": "GENIUS GROUPS SAS",
+      "emp_rccm": "ANNISG",
+      "emp_tel": "14122588"
+     },
+     "params": {
+      "p_at": 2,
+      "p_cmu_p": 500,
+      "p_cmu_s": 500,
+      "p_mat": 0.75,
+      "p_pf": 5,
+      "p_plaf_pf": 75000,
+      "p_plaf_ret": 3375000,
+      "p_ret_p": 7.7,
+      "p_ret_s": 6.3
+     }
+    },
+    "lists": {
+     "stg": [
+      {
+       "l": "Indemnité de stage",
+       "m": 50000
+      },
+      {
+       "l": "Indemnité de transport ",
+       "m": 10000
+      }
+     ]
+    },
+    "m": {
+     "acompte": "0",
+     "autre_lib": "Autre retenue",
+     "autre_mt": "0",
+     "avance": "0",
+     "cg_ant": "0",
+     "cg_pris": "0",
+     "its": "0",
+     "jours": "30",
+     "per_banque": "",
+     "per_mode": "Espèces",
+     "per_mois": "2026-09",
+     "per_paiement": "2026-10-31"
+    },
+    "p": {
+     "base": "0",
+     "cg_ant": "0",
+     "cmu_pers": "1",
+     "per_banque": "",
+     "per_mode": "Espèces",
+     "sal_adresse": "Abidjan Yopougon ",
+     "sal_categorie": "",
+     "sal_cnps": "",
+     "sal_contrat": "CDI",
+     "sal_dept": "Service client ",
+     "sal_embauche": "",
+     "sal_enfants": "0",
+     "sal_mail": "kouad@gmail.com ",
+     "sal_matricule": "GS-011026D",
+     "sal_nom": "KOUA  DAV ",
+     "sal_poste": "Commercial ",
+     "sal_situation": "Célibataire",
+     "sal_tel": "0178908900",
+     "stg_debut": "2026-07-01",
+     "stg_ecole": "UIST ",
+     "stg_fin": "2026-12-01",
+     "stg_tuteur": "MBENE ",
+     "stg_type": "Stage de qualification"
+    },
+    "type": "stagiaire"
+   },
+   "type": "stagiaire",
+   "id": "GG-BS-202609-00003"
+  },
+  {
+   "brut": 60000,
+   "emisLe": "2026-10-14T19:51:17.319Z",
+   "matricule": "GS-011026D",
+   "net": 60000,
+   "nom": "KOUA  DAV ",
+   "periode": "2026-10",
+   "personId": "lycybwsakou13fdvlqe3",
+   "seq": 2,
+   "snapshot": {
+    "co": {
+     "extras": [],
+     "fields": {
+      "emp_adresse": "Abidjan, Côte d'Ivoire",
+      "emp_cnps": "",
+      "emp_mail": "geniusgroups.ci@gmail.com",
+      "emp_ncc": "12987643728903I235849J",
+      "emp_nom": "GENIUS GROUPS SAS",
+      "emp_rccm": "ANNISG",
+      "emp_tel": "14122588"
+     },
+     "params": {
+      "p_at": 2,
+      "p_cmu_p": 500,
+      "p_cmu_s": 500,
+      "p_mat": 0.75,
+      "p_pf": 5,
+      "p_plaf_pf": 75000,
+      "p_plaf_ret": 3375000,
+      "p_ret_p": 7.7,
+      "p_ret_s": 6.3
+     }
+    },
+    "lists": {
+     "stg": [
+      {
+       "l": "Indemnité de stage",
+       "m": 50000
+      },
+      {
+       "l": "Indemnité de transport ",
+       "m": 10000
+      }
+     ]
+    },
+    "m": {
+     "acompte": "0",
+     "autre_lib": "Autre retenue",
+     "autre_mt": "0",
+     "avance": "0",
+     "cg_ant": "0",
+     "cg_pris": "0",
+     "its": "0",
+     "jours": "30",
+     "per_banque": "",
+     "per_mode": "Espèces",
+     "per_mois": "2026-10",
+     "per_paiement": "2026-10-31"
+    },
+    "p": {
+     "base": "0",
+     "cg_ant": "0",
+     "cmu_pers": "1",
+     "per_banque": "",
+     "per_mode": "Espèces",
+     "sal_adresse": "Abidjan Yopougon ",
+     "sal_categorie": "",
+     "sal_cnps": "",
+     "sal_contrat": "CDI",
+     "sal_dept": "Service client ",
+     "sal_embauche": "",
+     "sal_enfants": "0",
+     "sal_mail": "kouad@gmail.com ",
+     "sal_matricule": "GS-011026D",
+     "sal_nom": "KOUA  DAV ",
+     "sal_poste": "Commercial ",
+     "sal_situation": "Célibataire",
+     "sal_tel": "0178908900",
+     "stg_debut": "2026-07-01",
+     "stg_ecole": "UIST ",
+     "stg_fin": "2026-12-01",
+     "stg_tuteur": "MBENE ",
+     "stg_type": "Stage de qualification"
+    },
+    "type": "stagiaire"
+   },
+   "type": "stagiaire",
+   "id": "GG-BS-202610-00002"
+  }
+ ]
+}
