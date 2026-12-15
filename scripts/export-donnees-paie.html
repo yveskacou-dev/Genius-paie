@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exporter mes données de paie — GENIUS GROUPS</title>
+<style>
+  :root{--ink:#1B2050;--muted:#5E6483;--line:#DCE0EF;--accent:#2B3A9F;--ok:#1E7A4F;--warn:#A5531A;--bg:#F3F5FC}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+  main{max-width:720px;margin:0 auto;padding:28px 18px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;margin-bottom:16px}
+  h1{font-size:24px;margin:0 0 6px}
+  h2{font-size:16px;margin:0 0 8px}
+  p{margin:0 0 10px}
+  .muted{color:var(--muted)}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+  .stat{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:#F6F7FC}
+  .stat b{display:block;font-size:26px}
+  .stat span{font-size:12px;color:var(--muted);font-weight:600}
+  button{font:inherit;font-weight:700;border:0;border-radius:10px;padding:11px 18px;background:var(--accent);color:#fff;cursor:pointer}
+  button:disabled{opacity:.5;cursor:not-allowed}
+  button.ghost{background:#fff;color:var(--accent);border:1px solid var(--line)}
+  button:focus-visible{outline:2px solid #E8962E;outline-offset:2px}
+  .ok{color:var(--ok);font-weight:700}
+  .warn{color:var(--warn);font-weight:700}
+  table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}
+  th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}
+  td.n{text-align:right;font-variant-numeric:tabular-nums}
+  ol{padding-left:20px;margin:0}
+  li{margin-bottom:6px}
+  pre{background:#1B2050;color:#E8EAF8;padding:12px;border-radius:10px;font-size:11.5px;white-space:pre-wrap;word-break:break-all;max-height:200px;overflow:auto}
+  @media (max-width:560px){.stats{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <h1>Exporter mes données de paie</h1>
+    <p class="muted">Cet outil récupère les fiches du personnel, les bulletins émis et les informations de l'entreprise enregistrés <b>dans ce navigateur</b> par le générateur de bulletins (fichier HTML), puis crée le fichier à importer dans la nouvelle application.</p>
+    <div class="stats">
+      <div class="stat"><span>Bulletins émis</span><b id="nB">—</b></div>
+      <div class="stat"><span>Fiches du personnel</span><b id="nP">—</b></div>
+      <div class="stat"><span>Entreprise</span><b id="nC">—</b></div>
+    </div>
+    <p id="status" class="muted"></p>
+    <button type="button" id="dl" disabled>Télécharger le fichier de reprise</button>
+    <div id="list"></div>
+  </div>
+
+  <div class="card">
+    <h2>Si les compteurs restent à zéro</h2>
+    <ol>
+      <li>Ouvre cet outil <b>sur le même ordinateur et avec le même navigateur</b> (Chrome, Edge…) que ceux utilisés pour émettre les bulletins.</li>
+      <li>Place-le <b>dans le même dossier</b> que le fichier « Paie Generateur … .html » que tu utilises, puis ouvre-le d'un double-clic.</li>
+      <li>Toujours à zéro ? Ouvre ton générateur habituel, appuie sur <b>F12</b>, onglet <b>Console</b>, colle le code ci-dessous puis Entrée : le fichier se télécharge.</li>
+    </ol>
+    <pre id="snippet"></pre>
+    <button type="button" class="ghost" id="copy">Copier le code</button>
+  </div>
+</main>
+<script>
+(function(){
+  'use strict';
+  function read(k){ try{ var v=JSON.parse(localStorage.getItem(k)); return v==null?null:v; }catch(e){ return null; } }
+  function build(){
+    var persons=read('gg-personnel')||[], bulletins=read('gg-bulletins')||[], company=read('gg-company')||read('gg-employeur')||null;
+    return {format:'genius-paie-artifact',version:1,source:'navigateur',exportedAt:new Date().toISOString(),company:company,
+      persons:persons.map(function(p){ return {id:p.id,type:p.type,fields:p.fields||{},lists:p.lists||{},majLe:p.majLe||null}; }),
+      bulletins:bulletins};
+  }
+  var fmt=function(n){ return Math.round(+n||0).toLocaleString('fr-FR'); };
+  var data=build();
+  document.getElementById('nB').textContent=data.bulletins.length;
+  document.getElementById('nP').textContent=data.persons.length;
+  document.getElementById('nC').textContent=data.company?'Oui':'Non';
+  var st=document.getElementById('status'), btn=document.getElementById('dl');
+  if(data.bulletins.length||data.persons.length){
+    st.innerHTML='<span class="ok">Données trouvées dans ce navigateur.</span> Télécharge le fichier puis importe-le dans la nouvelle application (Comptes › Reprise de l\'ancienne version).';
+    btn.disabled=false;
+    if(data.bulletins.length){
+      document.getElementById('list').innerHTML='<table><thead><tr><th>N°</th><th>Nom</th><th>Période</th><th style="text-align:right">Net</th></tr></thead><tbody>'+
+        data.bulletins.map(function(b){ var t=document.createElement('td'); return '<tr><td>'+esc(b.id)+'</td><td>'+esc(b.nom)+'</td><td>'+esc(b.periode)+'</td><td class="n">'+fmt(b.net)+'</td></tr>'; }).join('')+'</tbody></table>';
+    }
+  } else {
+    st.innerHTML='<span class="warn">Aucune donnée trouvée dans ce navigateur depuis cet emplacement.</span> Suis les étapes ci-dessous.';
+  }
+  function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+  function download(obj){
+    var blob=new Blob([JSON.stringify(obj,null,1)],{type:'application/json'});
+    var a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='reprise-paie-navigateur.json';
+    document.body.appendChild(a); a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); },1500);
+  }
+  btn.onclick=function(){ download(build()); };
+  var snippet="(function(){function r(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}var d={format:'genius-paie-artifact',version:1,source:'navigateur',exportedAt:new Date().toISOString(),company:r('gg-company')||r('gg-employeur'),persons:(r('gg-personnel')||[]).map(function(p){return{id:p.id,type:p.type,fields:p.fields||{},lists:p.lists||{},majLe:p.majLe||null}}),bulletins:r('gg-bulletins')||[]};var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(d)],{type:'application/json'}));a.download='reprise-paie-navigateur.json';document.body.appendChild(a);a.click();console.log('Export : '+d.bulletins.length+' bulletin(s), '+d.persons.length+' fiche(s)')})();";
+  document.getElementById('snippet').textContent=snippet;
+  document.getElementById('copy').onclick=function(){ var b=this; (navigator.clipboard?navigator.clipboard.writeText(snippet):Promise.reject()).then(function(){ b.textContent='Code copié'; },function(){ b.textContent='Sélectionne le code et copie-le'; }); };
+})();
+</script>
+</body>
+</html>

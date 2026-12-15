@@ -1,0 +1,17 @@
+{
+  "name": "genius-paie",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gestion de la paie GENIUS GROUPS · Skills Factory — bulletins salariés et stagiaires (Côte d'Ivoire)",
+  "main": "server.js",
+  "type": "commonjs",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "nodemailer": "^6.9.16"
+  }
+}

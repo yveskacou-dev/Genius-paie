@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Paie — GENIUS GROUPS · Skills Factory</title>
+<link rel="icon" href="/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body class="signed-out">
+<div class="auth" id="auth"><div class="card auth-card" id="authBox"><p class="muted">Chargement…</p></div></div>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="tb-brand" href="#/"><span class="lg"><img class="logoImg" alt="Logo GENIUS GROUPS"></span><span><b>GENIUS GROUPS</b><small>Skills Factory</small></span></a>
+    <nav class="tb-nav" aria-label="Sections">
+      <a href="#/" data-nav="home">Accueil</a>
+      <a href="#/bulletin" data-nav="bulletin">Bulletin</a>
+      <a href="#/personnel" data-nav="personnel">Personnel</a>
+      <a href="#/emis" data-nav="emis">Émis</a>
+      <a href="#/tableau" data-nav="tableau" hidden>Tableau de bord</a>
+      <a href="#/entreprise" data-nav="entreprise">Entreprise</a>
+      <a href="#/comptes" data-nav="comptes" hidden>Comptes</a>
+      <a href="#/journal" data-nav="journal" hidden>Journal</a>
+    </nav>
+    <button type="button" class="theme" id="themeBtn"></button>
+    <button type="button" class="userbtn" id="userBtn" hidden aria-label="Mon compte"></button>
+  </div>
+</header>
+
+<section class="view" id="v-home" hidden></section>
+
+<section class="view" id="v-bulletin" hidden>
+  <div class="bwrap">
+    <aside class="card editor" id="bEditor" aria-label="Préparation du bulletin"></aside>
+    <div id="bStageSlot" style="min-width:0">
+    <main class="stage" id="stage">
+      <div class="stage-inner" id="stageInner">
+<article class="sheet" id="sheet" aria-label="Aperçu du bulletin A4">
+      <div class="wm" id="wm">BROUILLON</div>
+      <header class="s-head">
+        <div class="brand">
+          <div class="logo" id="logoBox"></div>
+          <div>
+            <div class="brand-name" data-o="emp_nom"></div>
+            <div class="brand-lines">
+              <div data-o="emp_adresse"></div>
+              <div id="o_contact"></div>
+              <div id="o_ids"></div>
+            </div>
+          </div>
+        </div>
+        <div class="title">
+          <h2 id="o_title">Bulletin de paie</h2>
+          <div class="period"><span id="o_periode"></span><span class="tag" id="o_tag"></span></div>
+          <div class="docid" id="o_docid"></div>
+          <div class="meta" id="o_paymeta"></div>
+        </div>
+      </header>
+
+      <section class="parties">
+        <div class="party">
+          <h3>Employeur</h3>
+          <dl class="kv" id="o_emp"></dl>
+        </div>
+        <div class="party">
+          <h3 id="o_who">Salarié</h3>
+          <dl class="kv" id="o_person"></dl>
+        </div>
+      </section>
+
+      <table class="pay" aria-label="Détail de la paie">
+        <thead>
+          <tr>
+            <th rowspan="2" style="width:36%">Rubrique</th>
+            <th rowspan="2">Base</th>
+            <th class="grp" colspan="3">Part salariale</th>
+            <th class="grp col-pat" colspan="2">Part patronale</th>
+          </tr>
+          <tr><th>Taux</th><th>Gains</th><th>Retenues</th><th class="col-pat">Taux</th><th class="col-pat">Montant</th></tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+
+      <section class="bottom">
+        <div class="net">
+          <div class="lbl">Net à payer</div>
+          <div class="amt num"><span id="o_net"></span><small>FCFA</small></div>
+          <div class="words" id="o_words"></div>
+        </div>
+        <div class="side">
+          <div class="box"><h4>Récapitulatif</h4><dl class="kv" id="o_recap"></dl></div>
+          <div class="box"><h4 id="o_box2t"></h4><dl class="kv" id="o_box2"></dl></div>
+          <div class="box wide" id="o_wide"></div>
+        </div>
+      </section>
+
+      <section class="sign">
+        <div><strong>L'employeur</strong><br>Cachet et signature</div>
+        <div><strong id="o_signwho">Le salarié</strong><br>« Reçu pour solde de la période », signature</div>
+      </section>
+
+      <footer class="foot">
+        <span id="o_legal"></span>
+        <span id="o_edit"></span>
+      </footer>
+    </article>
+      </div>
+    </main>
+    </div>
+  </div>
+</section>
+
+<section class="view" id="v-personnel" hidden>
+  <div id="pList">
+    <div class="vhead"><div><h1>Personnel</h1><p>Fiches des salariés et stagiaires, réutilisées pour chaque bulletin.</p></div>
+      <div class="actions" style="margin:0">
+        <button type="button" id="btnTpl">Modèle Excel</button>
+        <button type="button" id="btnExport">Exporter</button>
+        <button type="button" id="btnImport">Importer un fichier Excel</button>
+        <input type="file" id="fileImport" accept=".xlsx,.xls,.csv" hidden>
+        <button type="button" class="primary" id="btnAddPerson">+ Ajouter une personne</button></div></div>
+    <div class="card imp" id="impPanel" hidden></div>
+    <div class="card">
+      <div class="toolbar">
+        <input type="search" id="qP" placeholder="Nom, poste, matricule, téléphone" aria-label="Rechercher dans le personnel">
+        <select id="stP" aria-label="Filtrer par statut" style="width:auto"><option value="all">Tous les statuts</option><option>Actif</option><option>Suspendu</option><option>Départ</option></select>
+      </div>
+      <div class="seg" id="segP" style="margin-bottom:12px">
+        <button type="button" aria-pressed="true" data-v="all">Tous</button>
+        <button type="button" aria-pressed="false" data-v="salarie">Salariés</button>
+        <button type="button" aria-pressed="false" data-v="stagiaire">Stagiaires</button>
+      </div>
+      <div class="sum" id="sumP"></div>
+      <div id="listP"></div>
+    </div>
+  </div>
+  <div id="pDetailWrap" hidden><div class="card pcardwrap" id="pDetail"></div></div>
+</section>
+
+<section class="view" id="v-apercu" hidden>
+  <div class="card aptools" id="apTools"></div>
+  <div class="apstage" id="apStage"></div>
+</section>
+
+<section class="view" id="v-emis" hidden>
+  <div class="vhead"><div><h1>Bulletins émis</h1><p>Chaque bulletin porte un numéro unique et peut être réimprimé à l'identique.</p></div></div>
+  <div class="card">
+    <div class="toolbar">
+      <input type="search" id="qB" placeholder="N° de bulletin, nom, matricule" aria-label="Rechercher un bulletin">
+      <input type="month" id="mB" aria-label="Filtrer par mois" style="width:auto">
+      <button type="button" class="small ghost" id="mBclear">Tous les mois</button>
+    </div>
+    <div class="seg" id="segB" style="margin-bottom:12px">
+      <button type="button" aria-pressed="true" data-v="all">Tous</button>
+      <button type="button" aria-pressed="false" data-v="salarie">Salariés</button>
+      <button type="button" aria-pressed="false" data-v="stagiaire">Stagiaires</button>
+    </div>
+    <div class="sum" id="sumB"></div>
+    <div id="listB"></div>
+  </div>
+</section>
+
+<section class="view" id="v-tableau" hidden>
+  <div class="vhead"><div><h1>Tableau de bord</h1><p>Masse salariale, cotisations CNPS et impôts (parts salariale et patronale), paiements effectués.</p></div></div>
+  <div class="dash" id="dashBody"></div>
+</section>
+
+<section class="view" id="v-comptes" hidden>
+  <div class="vhead"><div><h1>Comptes</h1><p>Accès des collaborateurs : comptes simples, administrateurs et droits délégués.</p></div>
+    <button type="button" class="primary" id="btnAddUser">+ Nouveau compte</button></div>
+  <div class="dash" id="usersBody"></div>
+</section>
+
+<section class="view" id="v-journal" hidden>
+  <div class="vhead"><div><h1>Journal d'activité</h1><p>Qui a fait quoi, et quand.</p></div></div>
+  <div class="card">
+    <div class="toolbar">
+      <input type="search" id="jQ" placeholder="Rechercher (n° de bulletin, nom…)" aria-label="Rechercher dans le journal">
+      <select id="jUser" aria-label="Filtrer par utilisateur" style="width:auto"><option value="">Tous les utilisateurs</option></select>
+      <select id="jAct" aria-label="Filtrer par type d'action" style="width:auto">
+        <option value="">Toutes les actions</option><option value="bulletin.">Bulletins</option><option value="person.">Personnel</option>
+        <option value="payment.">Paiements</option><option value="company.">Entreprise</option><option value="user.">Comptes</option><option value="auth.">Connexions</option></select>
+      <label class="f" style="flex-direction:row;align-items:center;gap:6px">Du<input type="date" id="jFrom" style="width:auto"></label>
+      <label class="f" style="flex-direction:row;align-items:center;gap:6px">au<input type="date" id="jTo" style="width:auto"></label>
+    </div>
+    <div id="jList"></div>
+    <div style="text-align:center;margin-top:12px"><button type="button" id="jMore" hidden>Afficher plus</button></div>
+  </div>
+</section>
+
+<section class="view" id="v-entreprise" hidden>
+  <div class="vhead"><div><h1>Entreprise</h1><p>Renseignées une seule fois, ces informations figurent automatiquement sur tous les bulletins.</p></div></div>
+  <div class="ent" id="entBody"></div>
+</section>
+
+<div class="panel" id="panel" hidden><div class="box" role="dialog" aria-modal="true"></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<div class="modal" id="modal" hidden>
+  <div class="box" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <h3 id="mTitle"></h3><p id="mText"></p>
+    <div class="btns"><button type="button" id="mNo">Annuler</button><button type="button" class="primary" id="mYes">Confirmer</button></div>
+  </div>
+</div>
+<script src="/vendor/xlsx.full.min.js" defer></script>
+<script src="/js/calc.js"></script>
+<script src="/js/app.js"></script>
+</body>
+</html>

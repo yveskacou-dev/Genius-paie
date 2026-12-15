@@ -1,0 +1,9 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "Installer les dépendances", "type": "shell", "command": "npm install", "problemMatcher": [] },
+    { "label": "Démarrer la paie", "type": "shell", "command": "npm start", "isBackground": true, "problemMatcher": [],
+      "group": { "kind": "build", "isDefault": true } },
+    { "label": "Démarrer (rechargement auto pendant le développement)", "type": "shell", "command": "npm run dev", "isBackground": true, "problemMatcher": [] }
+  ]
+}
